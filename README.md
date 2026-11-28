@@ -30,22 +30,22 @@ It's free, takes one click, and it's how other students and job seekers discover
 <!-- upcoming-events:start -->
 **375 upcoming events**: 52 hackathons, 158 conferences and 165 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: November 27, 2026.</sub>
+<sub>Updated automatically every day. Last update: November 28, 2026.</sub>
 
-### 🆕 Just announced (70 this week)
+### 🆕 Just announced (63 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [Workday Internal Hackathon](https://connect.events.workday.com/aiaf) | Nov 30⁠–⁠Dec 2 | Pleasanton, CA | Hackathon |
 | [HackBU](https://hackbu.org/) | Jan 30⁠–⁠31 | Vestal, NY | Hackathon |
 | [Boise Code Camp 2027](https://www.boisecodecamp.com) | May 1 | Boise, ID | Conference |
-| [PyCon US 2027](https://us.pycon.org/) | May 12⁠–⁠18 | Long Beach, CA | Conference |
 | [Devopsdays Baltimore](https://devopsdays.org/events/2027-baltimore) | May 18⁠–⁠19 | Baltimore, MD | Conference |
-| [After Hours at GTC with Rafay + Protopia](https://luma.com/f1garrsi) | Dec 1⁠–⁠2 | Washington, District of Columbia | Meetup |
 | [An Evening above Washington D.C. hosted by Netris & Rafay \| GTC DC](https://luma.com/zkhfakhz) | Dec 1 | Washington, District of Columbia | Meetup |
 | [Build It, Scale It, Govern It: The Mission-Ready AI Factory \| Accenture + Rafay](https://luma.com/5fj9vwtz) | Dec 1 | Washington, District of Columbia | Meetup |
-| [Intuitive IQ: Decision Intelligence Engine on AWS - Turn Bedrock agents into decisions you can act on.](https://luma.com/ywf0ligq) | Dec 1 | Las Vegas, Nevada | Meetup |
-| [Más allá de los Techos de Cristal - Building the Future of AI, Together](https://luma.com/a4e4clgn) | Dec 1⁠–⁠2 | Las Vegas, Nevada | Meetup |
+| [Nebius presents: After Hours at GTC Washington, D.C.](https://luma.com/nebius-z236) | Dec 1 | Washington, District of Columbia | Meetup |
+| [Security Leaders Happy Hour: Oysters & Old Fashioneds](https://luma.com/j1aecyqr) | Dec 1 | Las Vegas, Nevada | Meetup |
+| [Sushi:Con at re:Invent](https://luma.com/okf3c3o5) | Dec 1 | Las Vegas, Nevada | Meetup |
+| [The Atlas Club at re:Invent](https://luma.com/mongodb-uv7n) | Dec 1 | Las Vegas, Nevada | Meetup |
 
 ### 🏁 Next hackathons
 
