@@ -28,30 +28,29 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**375 upcoming events**: 52 hackathons, 158 conferences and 165 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**373 upcoming events**: 52 hackathons, 157 conferences and 164 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: November 29, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 1, 2026.</sub>
 
-### 🆕 Just announced (60 this week)
+### 🆕 Just announced (29 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [Workday Internal Hackathon](https://connect.events.workday.com/aiaf) | Nov 30⁠–⁠Dec 2 | Pleasanton, CA | Hackathon |
-| [HackBU](https://hackbu.org/) | Jan 30⁠–⁠31 | Vestal, NY | Hackathon |
-| [An Evening above Washington D.C. hosted by Netris & Rafay \| GTC DC](https://luma.com/zkhfakhz) | Dec 1 | Washington, District of Columbia | Meetup |
-| [Build It, Scale It, Govern It: The Mission-Ready AI Factory \| Accenture + Rafay](https://luma.com/5fj9vwtz) | Dec 1 | Washington, District of Columbia | Meetup |
-| [Nebius presents: After Hours at GTC Washington, D.C.](https://luma.com/nebius-z236) | Dec 1 | Washington, District of Columbia | Meetup |
 | [Security Leaders Happy Hour: Oysters & Old Fashioneds](https://luma.com/j1aecyqr) | Dec 1 | Las Vegas, Nevada | Meetup |
 | [Sushi:Con at re:Invent](https://luma.com/okf3c3o5) | Dec 1 | Las Vegas, Nevada | Meetup |
-| [The Atlas Club at re:Invent](https://luma.com/mongodb-uv7n) | Dec 1 | Las Vegas, Nevada | Meetup |
-| [Vibe Night in Sandy Springs (w/ The AI Collective)](https://luma.com/aic-us-12-1) | Dec 1⁠–⁠2 | Sandy Springs, Georgia | Meetup |
-| [AWS re:Invent 2026 Cyber Buffet at Wynn Las Vegas by Agentic Fabriq](https://luma.com/nhc9w3g2) | Dec 2 | Las Vegas, Nevada | Meetup |
+| [At the Table: A Tavily Dinner in Vegas](https://luma.com/tavily-qdby) | Dec 2 | Las Vegas, Nevada | Meetup |
+| [Building Fraud AI as a Competitive Advantage Breakfast](https://luma.com/nebius-nls5) | Dec 2 | Washington, District of Columbia | Meetup |
+| [K-AI Connect: Korean AI Founders Meet Las Vegas](https://luma.com/qwx82hgc) | Dec 2 | Las Vegas, Nevada | Meetup |
+| [Svitla Systems × OutSystems VIP Executive Dinner \| Las Vegas](https://luma.com/svitla-outsystems-dinner) | Dec 2 | Las Vegas, Nevada | Meetup |
+| [Topgolf at MGM Grand: Agents on the Course](https://luma.com/ua0nxco0) | Dec 2 | Las Vegas, Nevada | Meetup |
+| [re:Fresh \| Happy Hour with Leapfrog](https://luma.com/7t7h1ahm) | Dec 2 | Las Vegas, Nevada | Meetup |
+| [A Night at the Sphere with Bird](https://luma.com/exlop5zj) | Dec 3 | Las Vegas, Nevada | Meetup |
 
 ### 🏁 Next hackathons
 
 | Event | When | Where |
 |---|---|---|
-| [Workday Internal Hackathon](https://connect.events.workday.com/aiaf) | Nov 30⁠–⁠Dec 2 | Pleasanton, CA |
 | [Hack Cats](https://hackkstate.tech/) | Dec 4⁠–⁠6 | Manhattan, Kansas |
 | [Mango Hacks](https://mangohacks.ecily.org) | Dec 5⁠–⁠6 | Pleasanton, California |
 | [AI Hackathon: Sales Copilot AI](https://luma.com/SalesCopilotAI) | Dec 12⁠–⁠13 | San Francisco, California |
@@ -61,6 +60,7 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [QWER Hacks](https://www.qwerhacks.com/) | Jan 16⁠–⁠17 | Los Angeles, CA |
 | [Hoya Hacks 2027](https://hoya-hacks-2027.devpost.com/) | Jan 22⁠–⁠24 | Washington, District of Columbia |
 | [Earth Hacks 2027](https://earthhacks.dev) | Jan 23⁠–⁠24 | San Francisco, California |
+| [GSD Hackathon - Get Shit Done](https://tbd-hackathon.devpost.com/) | Jan 23 | Philadelphia, Pennsylvania |
 <!-- upcoming-events:end -->
 
 ## 📬 Get new events by email

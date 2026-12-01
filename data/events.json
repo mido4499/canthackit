@@ -24,35 +24,6 @@
    "notified": true
   },
   {
-   "name": "Durham | Claude Meetup - Job Edition",
-   "url": "https://luma.com/claude-f2wa",
-   "kind": "meetup",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "city": "Durham",
-   "state": "North Carolina",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-18",
-   "notified": true
-  },
-  {
-   "name": "KubeAuto Day Las Vegas",
-   "url": "https://kubeauto.day/las-vegas",
-   "kind": "conference",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "city": "Las Vegas, NV",
-   "state": "",
-   "sources": [
-    "dev.events",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "AI Dev NYC 2026",
    "url": "https://ai-dev.deeplearning.ai/",
    "kind": "conference",
@@ -112,20 +83,6 @@
    "notified": true
   },
   {
-   "name": "Intuitive 5k Run \ud83c\udfc5by Intuitive + AWS + Anthropic",
-   "url": "https://luma.com/q3t4x3bz",
-   "kind": "meetup",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-14",
-   "notified": true
-  },
-  {
    "name": "NVIDIA GTC Washington",
    "url": "https://dev.events/conferences/nvidia-gtc-washington-wx7ewrne",
    "kind": "conference",
@@ -151,34 +108,6 @@
     "luma"
    ],
    "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "Stripe Breakfast @ re:Invent",
-   "url": "https://luma.com/5d5kb5cd",
-   "kind": "meetup",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-03",
-   "notified": true
-  },
-  {
-   "name": "Stripe Day Party @ re:Invent",
-   "url": "https://luma.com/smd6cz24",
-   "kind": "meetup",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-25",
    "notified": true
   },
   {
@@ -1457,6 +1386,20 @@
    "notified": true
   },
   {
+   "name": "Intuitive 5k Run \ud83c\udfc5",
+   "url": "https://luma.com/q3t4x3bz",
+   "kind": "meetup",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-01",
+   "notified": false
+  },
+  {
    "name": "Miami | Claude Mix Lab",
    "url": "https://luma.com/claude-4vj1",
    "kind": "meetup",
@@ -2319,6 +2262,20 @@
    "notified": true
   },
   {
+   "name": "n8n Workshop Worcester \u00b7 n8n for the Holidays: Meet, Network and Learn",
+   "url": "https://luma.com/n8n-uviw",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Worcester",
+   "state": "Massachusetts",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-01",
+   "notified": false
+  },
+  {
    "name": "Nucleate Rhode Island \u2014 Winter Women's Dinner 2026",
    "url": "https://luma.com/6kjlccan",
    "kind": "meetup",
@@ -2373,6 +2330,20 @@
    ],
    "first_seen": "2026-11-24",
    "notified": true
+  },
+  {
+   "name": "Codex Community Meetup \u2014 Build Stuff Which Matters",
+   "url": "https://luma.com/moifqrhg",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "city": "Seattle",
+   "state": "Washington",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-01",
+   "notified": false
   },
   {
    "name": "KCD Florida",

@@ -1,6 +1,5 @@
 {
  "https://adahacks-2027.devpost.com/": null,
- "https://agentic-ai-elevenlabs-night.devpost.com/": null,
  "https://bearhacks2027.devpost.com/": {
   "city": "Mississauga",
   "end": "2027-04-25T10:00:00.000-04:00",
@@ -16,6 +15,7 @@
   "state": "California",
   "us": true
  },
+ "https://bitsxlamarato-2026.devpost.com/": null,
  "https://build305.devpost.com/": null,
  "https://business-battkefuekd.devpost.com/": {
   "city": "Yorba Linda",
@@ -25,6 +25,7 @@
   "us": true
  },
  "https://checkpoint-journeys-hanoi.devpost.com/": null,
+ "https://circuitbreak-2026.devpost.com/": null,
  "https://civic-hacks-2027-32027.devpost.com/": null,
  "https://desert-dev-lab-2027.devpost.com/": {
   "city": "Albuquerque",
@@ -122,7 +123,7 @@
   "state": "Ohio",
   "us": true
  },
- "https://kickstart-2026.devpost.com/": null,
+ "https://lancerhacks-x-32290.devpost.com/": null,
  "https://lumahacks.devpost.com/": null,
  "https://nsh-rpi-2027.devpost.com/": {
   "city": "Troy",
@@ -205,6 +206,7 @@
   "us": true
  },
  "https://visionhacks.devpost.com/": null,
+ "https://whrac.devpost.com/": null,
  "https://whs-build.devpost.com/": null,
  "https://wics-geaux-hack-2027.devpost.com/": null,
  "https://youtube-automation-hackathon.devpost.com/": {
