@@ -27,6 +27,7 @@
  "https://checkpoint-journeys-hanoi.devpost.com/": null,
  "https://circuitbreak-2026.devpost.com/": null,
  "https://civic-hacks-2027-32027.devpost.com/": null,
+ "https://columbia-devfest-2027.devpost.com/": null,
  "https://desert-dev-lab-2027.devpost.com/": {
   "city": "Albuquerque",
   "end": "2027-04-25T16:30:00.000-04:00",
@@ -56,7 +57,9 @@
   "us": false
  },
  "https://devnetwork-api-hackathon-2027.devpost.com/": null,
+ "https://dragonhacks-2027.devpost.com/": null,
  "https://eaglehacks2027.devpost.com/": null,
+ "https://econet-e-novate-hackathon-2026.devpost.com/": null,
  "https://ese4500f26.devpost.com/": {
   "city": "Philadelphia",
   "end": "2026-12-07T17:00:00.000-05:00",
@@ -191,6 +194,7 @@
   "state": "California",
   "us": true
  },
+ "https://testsubmissionhackathon.devpost.com/": null,
  "https://ticket-to-hack.devpost.com/": {
   "city": "University of Virginia",
   "end": "2027-02-28T17:00:00.000-05:00",
@@ -198,6 +202,7 @@
   "state": "Virginia",
   "us": true
  },
+ "https://vandyhacks-xiii.devpost.com/": null,
  "https://vibecode-animated-maps.devpost.com/": {
   "city": "South Plainfield",
   "end": "2026-12-20T17:00:00.000-05:00",
@@ -207,7 +212,6 @@
  },
  "https://visionhacks.devpost.com/": null,
  "https://whrac.devpost.com/": null,
- "https://whs-build.devpost.com/": null,
  "https://wics-geaux-hack-2027.devpost.com/": null,
  "https://youtube-automation-hackathon.devpost.com/": {
   "city": "Vancouver",

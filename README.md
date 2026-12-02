@@ -28,24 +28,24 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**373 upcoming events**: 52 hackathons, 157 conferences and 164 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**368 upcoming events**: 56 hackathons, 162 conferences and 150 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 1, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 2, 2026.</sub>
 
-### 🆕 Just announced (29 this week)
+### 🆕 Just announced (27 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [Workday Internal Hackathon](https://connect.events.workday.com/aiaf) | Nov 30⁠–⁠Dec 2 | Pleasanton, CA | Hackathon |
-| [Security Leaders Happy Hour: Oysters & Old Fashioneds](https://luma.com/j1aecyqr) | Dec 1 | Las Vegas, Nevada | Meetup |
-| [Sushi:Con at re:Invent](https://luma.com/okf3c3o5) | Dec 1 | Las Vegas, Nevada | Meetup |
-| [At the Table: A Tavily Dinner in Vegas](https://luma.com/tavily-qdby) | Dec 2 | Las Vegas, Nevada | Meetup |
-| [Building Fraud AI as a Competitive Advantage Breakfast](https://luma.com/nebius-nls5) | Dec 2 | Washington, District of Columbia | Meetup |
-| [K-AI Connect: Korean AI Founders Meet Las Vegas](https://luma.com/qwx82hgc) | Dec 2 | Las Vegas, Nevada | Meetup |
-| [Svitla Systems × OutSystems VIP Executive Dinner \| Las Vegas](https://luma.com/svitla-outsystems-dinner) | Dec 2 | Las Vegas, Nevada | Meetup |
-| [Topgolf at MGM Grand: Agents on the Course](https://luma.com/ua0nxco0) | Dec 2 | Las Vegas, Nevada | Meetup |
-| [re:Fresh \| Happy Hour with Leapfrog](https://luma.com/7t7h1ahm) | Dec 2 | Las Vegas, Nevada | Meetup |
-| [A Night at the Sphere with Bird](https://luma.com/exlop5zj) | Dec 3 | Las Vegas, Nevada | Meetup |
+| [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA | Hackathon |
+| [DataHacks](https://datahacks.ds3ucsd.com) | Jan 16⁠–⁠17 | La Jolla, California | Hackathon |
+| [Mango Hacks](https://mangohacks.ecily.org) | Jan 23 | Pleasanton, California | Hackathon |
+| [Code for Change](https://code-4-change.com/) | Jan 30⁠–⁠31 | Gainesville, Florida | Hackathon |
+| [DevFest Pennsylvania State University 2026](https://gdg.community.dev/events/details/google-gdg-on-campus-pennsylvania-state-university-state-college-united-states-presents-devfest-pennsylvania-state-university-2026/) | Dec 5 | State College, PA | Conference |
+| [PGDay Boston 2027](https://2027.pgdayboston.org/) | Apr 10 | Boston, MA | Conference |
+| [SREcon27 Americas](https://www.usenix.org/conference/srecon27americas) | Apr 12⁠–⁠14 | Seattle, WA | Conference |
+| [Orlando Code Camp 2027](https://orlandocodecamp.com/) | Apr 17 | Sanford, FL | Conference |
+| [All Things AI 2027](https://events.allthingsai.org/events/all-things-ai-2027) | Apr 18⁠–⁠20 | Raleigh, NC | Conference |
 
 ### 🏁 Next hackathons
 
@@ -55,12 +55,12 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [Mango Hacks](https://mangohacks.ecily.org) | Dec 5⁠–⁠6 | Pleasanton, California |
 | [AI Hackathon: Sales Copilot AI](https://luma.com/SalesCopilotAI) | Dec 12⁠–⁠13 | San Francisco, California |
 | [Vibe Code Animated Maps](https://vibecode-animated-maps.devpost.com/) | Dec 20 | South Plainfield, New Jersey |
+| [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA |
 | [Sentinel Hacks](https://www.sentinelhacks.tech/) | Jan 9 | Sunnyvale, California |
+| [DataHacks](https://datahacks.ds3ucsd.com) | Jan 16⁠–⁠17 | La Jolla, California |
 | [HackBI X](https://hackbi.org/) | Jan 16⁠–⁠17 | Alexandria, Virginia |
 | [QWER Hacks](https://www.qwerhacks.com/) | Jan 16⁠–⁠17 | Los Angeles, CA |
 | [Hoya Hacks 2027](https://hoya-hacks-2027.devpost.com/) | Jan 22⁠–⁠24 | Washington, District of Columbia |
-| [Earth Hacks 2027](https://earthhacks.dev) | Jan 23⁠–⁠24 | San Francisco, California |
-| [GSD Hackathon - Get Shit Done](https://tbd-hackathon.devpost.com/) | Jan 23 | Philadelphia, Pennsylvania |
 <!-- upcoming-events:end -->
 
 ## 📬 Get new events by email
