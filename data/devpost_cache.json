@@ -1,5 +1,8 @@
 {
  "https://adahacks-2027.devpost.com/": null,
+ "https://algosoup-fde-hackathon.devpost.com/": null,
+ "https://amherst-flashpoint-hackathon.devpost.com/": null,
+ "https://atmhackathon.devpost.com/": null,
  "https://bearhacks2027.devpost.com/": {
   "city": "Mississauga",
   "end": "2027-04-25T10:00:00.000-04:00",
@@ -28,13 +31,6 @@
  "https://circuitbreak-2026.devpost.com/": null,
  "https://civic-hacks-2027-32027.devpost.com/": null,
  "https://columbia-devfest-2027.devpost.com/": null,
- "https://desert-dev-lab-2027.devpost.com/": {
-  "city": "Albuquerque",
-  "end": "2027-04-25T16:30:00.000-04:00",
-  "start": "2027-04-24T10:00:00.000-04:00",
-  "state": "New Mexico",
-  "us": true
- },
  "https://developerweek-2027-hackathon.devpost.com/": {
   "city": "Santa Clara",
   "end": "2027-02-11T13:00:00.000-05:00",
@@ -91,6 +87,7 @@
   "us": false
  },
  "https://hack-the-galaxy-2027.devpost.com/": null,
+ "https://hack-the-ridge-2026.devpost.com/": null,
  "https://hackai-toronto.devpost.com/": null,
  "https://hackstorm3.devpost.com/": {
   "city": "San Francisco",
@@ -194,7 +191,6 @@
   "state": "California",
   "us": true
  },
- "https://testsubmissionhackathon.devpost.com/": null,
  "https://ticket-to-hack.devpost.com/": {
   "city": "University of Virginia",
   "end": "2027-02-28T17:00:00.000-05:00",
@@ -202,6 +198,7 @@
   "state": "Virginia",
   "us": true
  },
+ "https://ucl-legal-tech-hackathon.devpost.com/": null,
  "https://vandyhacks-xiii.devpost.com/": null,
  "https://vibecode-animated-maps.devpost.com/": {
   "city": "South Plainfield",

@@ -24,22 +24,6 @@
    "notified": true
   },
   {
-   "name": "APIConf",
-   "url": "https://apiconf.io",
-   "kind": "conference",
-   "start": "2026-11-30",
-   "end": "2026-12-02",
-   "city": "Clear Water, FL",
-   "state": "",
-   "sources": [
-    "confs.tech",
-    "dev.events",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "AWS re:Invent 2026",
    "url": "https://dev.events/conferences/aws-re-invent-2026-o9jzz7v8",
    "kind": "conference",
@@ -69,34 +53,6 @@
    "notified": true
   },
   {
-   "name": "Workday Internal Hackathon",
-   "url": "https://connect.events.workday.com/aiaf",
-   "kind": "hackathon",
-   "start": "2026-11-30",
-   "end": "2026-12-02",
-   "city": "Pleasanton",
-   "state": "CA",
-   "sources": [
-    "mlh"
-   ],
-   "first_seen": "2026-11-26",
-   "notified": true
-  },
-  {
-   "name": "After Hours at GTC with Rafay + Protopia",
-   "url": "https://luma.com/f1garrsi",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-21",
-   "notified": true
-  },
-  {
    "name": "Agentic AI Foundation ( AAIF ) December Talks",
    "url": "https://luma.com/aaif-seattle",
    "kind": "conference",
@@ -108,118 +64,6 @@
     "developers.events"
    ],
    "first_seen": "2026-10-31",
-   "notified": true
-  },
-  {
-   "name": "Blackwell Evening by Fluence @ Nvidia GTC, DC",
-   "url": "https://luma.com/0axn7b35",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-19",
-   "notified": true
-  },
-  {
-   "name": "hosted\u00b7ai: GPU Market Forum, Washington DC Edition",
-   "url": "https://luma.com/x22wzxjq",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-19",
-   "notified": true
-  },
-  {
-   "name": "Leadership Luxury - AI Leaders Outing at Re:Invent",
-   "url": "https://luma.com/g6osva6k",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-18",
-   "notified": true
-  },
-  {
-   "name": "M\u00e1s all\u00e1 de los Techos de Cristal - Building the Future of AI, Together",
-   "url": "https://luma.com/a4e4clgn",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-21",
-   "notified": true
-  },
-  {
-   "name": "n8n Chicago: Meetup",
-   "url": "https://luma.com/n8n-0nyx",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Chicago",
-   "state": "Illinois",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-09",
-   "notified": true
-  },
-  {
-   "name": "NVIDIA Howard Vibe Hack 2026",
-   "url": "https://luma.com/howard-hackathon",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-19",
-   "notified": true
-  },
-  {
-   "name": "Vibe Night in Sandy Springs (w/ The AI Collective)",
-   "url": "https://luma.com/aic-us-12-1",
-   "kind": "meetup",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "city": "Sandy Springs",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "A Heroes' Welcome : CodeRabbit's Welcome Reception at AWS re:Invent",
-   "url": "https://luma.com/26-12-reinvent-welcome-event",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-18",
    "notified": true
   },
   {
@@ -237,90 +81,6 @@
    "notified": true
   },
   {
-   "name": "At the Table: A Tavily Dinner in Vegas",
-   "url": "https://luma.com/tavily-qdby",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-26",
-   "notified": true
-  },
-  {
-   "name": "AWS re:Invent - World happy hour & races",
-   "url": "https://luma.com/62b7muqf",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-16",
-   "notified": true
-  },
-  {
-   "name": "AWS re:Invent 2026 Cyber Buffet at Wynn Las Vegas by Agentic Fabriq",
-   "url": "https://luma.com/nhc9w3g2",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "AWS re:Invent 2026 Executive Cocktail Hour - Holiday Edition \ud83c\udf84",
-   "url": "https://luma.com/executive-cocktail-hour-reinvent",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-08",
-   "notified": true
-  },
-  {
-   "name": "AWS re:Invent 2026: After-Hours Social",
-   "url": "https://luma.com/x3ftka38",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "AWS re:Invent Pit Stop",
-   "url": "https://luma.com/ul0tgyw9",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
    "name": "Brookhaven Monthly Meetup (w/ The AI Collective)",
    "url": "https://luma.com/aic-at-12-2b",
    "kind": "meetup",
@@ -332,174 +92,6 @@
     "luma"
    ],
    "first_seen": "2026-11-22",
-   "notified": true
-  },
-  {
-   "name": "Building Fraud AI as a Competitive Advantage Breakfast",
-   "url": "https://luma.com/nebius-nls5",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
-   "name": "CISO Dallas 2026",
-   "url": "https://dev.events/conferences/ciso-dallas-2026-almslz4z",
-   "kind": "conference",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Dallas",
-   "state": "",
-   "sources": [
-    "dev.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "CISO Games GYM @ AWS re:Invent 2026",
-   "url": "https://luma.com/sad3ha3e",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "Confidential AI Summit at NVIDIA GTC DC 2026",
-   "url": "https://luma.com/7qrtwear",
-   "kind": "conference",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-20",
-   "notified": true
-  },
-  {
-   "name": "CTRL+RUN: Security Leader Dinner @ AWS re:Invent",
-   "url": "https://luma.com/gtc8v65n",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-12",
-   "notified": true
-  },
-  {
-   "name": "Deepgram Speak Easy | Co-hosted by Krisp & Twilio",
-   "url": "https://luma.com/reinvent-speak-easy",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-03",
-   "notified": true
-  },
-  {
-   "name": "Exclusive Lunch hosted by Tensor9 at SUSHISAMBA @ re:Invent",
-   "url": "https://luma.com/b9f1zukl",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-02",
-   "notified": true
-  },
-  {
-   "name": "Executive Reception Washington D.C. hosted by Netris | GTC DC",
-   "url": "https://luma.com/5wuf4v9l",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "Executive Roundtable @ AWS re:Invent: What does it take to trust Agents in prod?",
-   "url": "https://luma.com/platform-m5sv",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "F1 Simulators with Archera and Labra",
-   "url": "https://luma.com/x6201711",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-06",
-   "notified": true
-  },
-  {
-   "name": "Finops After Dark @re:Invent",
-   "url": "https://luma.com/fad-rdl4",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "Flight Club with PlanetScale, Laravel, Sentry, and WorkOS",
-   "url": "https://luma.com/planet-1sbk",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-12",
    "notified": true
   },
   {
@@ -545,34 +137,6 @@
    "notified": true
   },
   {
-   "name": "Got an idea? Build and deploy a game to EKS in 2 Hours @ AWS re:Invent",
-   "url": "https://luma.com/platform-xwr7",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-07",
-   "notified": true
-  },
-  {
-   "name": "Happy Hour at Topgolf Las Vegas with Cloudelligent, Honeycomb, and Archera",
-   "url": "https://luma.com/iep58i08",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "Happy Hour with vCluster - Setting Boundaries for AI Factories and Agents",
    "url": "https://luma.com/niw7332e",
    "kind": "meetup",
@@ -587,34 +151,6 @@
    "notified": true
   },
   {
-   "name": "House of Valkey 2026",
-   "url": "https://luma.com/qi5jgr7d",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-28",
-   "notified": true
-  },
-  {
-   "name": "K-AI Connect: Korean AI Founders Meet Las Vegas",
-   "url": "https://luma.com/qwx82hgc",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
    "name": "Le Labo Experience at AWS re:Invent",
    "url": "https://luma.com/h6xgam7u",
    "kind": "meetup",
@@ -626,20 +162,6 @@
     "luma"
    ],
    "first_seen": "2026-11-21",
-   "notified": true
-  },
-  {
-   "name": "Loop8 Atomic AI @ re:Invent",
-   "url": "https://luma.com/81ohayyc",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
    "notified": true
   },
   {
@@ -671,20 +193,6 @@
    "notified": true
   },
   {
-   "name": "NVIDIA Developer Live Agent Gauntlet",
-   "url": "https://luma.com/nvidia-live-agent-gauntlet-gtc-dc-2026",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-02",
-   "notified": true
-  },
-  {
    "name": "ODSC AI NYC 2026: AI for Work Summit",
    "url": "https://summit.ai/",
    "kind": "conference",
@@ -696,146 +204,6 @@
     "developers.events"
    ],
    "first_seen": "2026-10-24",
-   "notified": true
-  },
-  {
-   "name": "Omega Mart After Hours @re:Invent",
-   "url": "https://luma.com/omega-mart-after-hours",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-11",
-   "notified": true
-  },
-  {
-   "name": "Pit Stop: Hydrolix + Monad at F1 Arcade",
-   "url": "https://luma.com/z0npkjtn",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-03",
-   "notified": true
-  },
-  {
-   "name": "re:Fresh | Happy Hour with Leapfrog",
-   "url": "https://luma.com/7t7h1ahm",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-27",
-   "notified": true
-  },
-  {
-   "name": "re:Invent with Act: re:Target Happy Hour at Flight Club",
-   "url": "https://luma.com/rx2pexmr",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-03",
-   "notified": true
-  },
-  {
-   "name": "Reinvent CTO Lunch Wednesday 2026",
-   "url": "https://luma.com/94nhxjot",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-31",
-   "notified": true
-  },
-  {
-   "name": "SaaSNova Networking Dinner \u00b7 Las Vegas 2026",
-   "url": "https://luma.com/ezge7r14",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-15",
-   "notified": true
-  },
-  {
-   "name": "Security & Engineering Leaders Brunch & Bowling Summit Hosted by U&I Ventures #AWSreInvent2026",
-   "url": "https://luma.com/e66e984m",
-   "kind": "conference",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-18",
-   "notified": true
-  },
-  {
-   "name": "Spacelift + Topgolf @ AWS re:Invent",
-   "url": "https://luma.com/sq8yhpzu",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-22",
-   "notified": true
-  },
-  {
-   "name": "Svitla Systems \u00d7 OutSystems VIP Executive Dinner | Las Vegas",
-   "url": "https://luma.com/svitla-outsystems-dinner",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
-   "name": "Taco Tuesday Tech Connect with BairesDev at AWS re:Invent",
-   "url": "https://luma.com/a9duyd99",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-04",
    "notified": true
   },
   {
@@ -868,20 +236,6 @@
    "notified": true
   },
   {
-   "name": "The AWS re:Invent helicopter tour",
-   "url": "https://luma.com/scanner-fmqq",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-03",
-   "notified": true
-  },
-  {
    "name": "The GPU Happy Hour",
    "url": "https://luma.com/dq4cfzjj",
    "kind": "meetup",
@@ -893,20 +247,6 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "Topgolf at MGM Grand: Agents on the Course",
-   "url": "https://luma.com/ua0nxco0",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
    "notified": true
   },
   {
@@ -977,6 +317,20 @@
     "luma"
    ],
    "first_seen": "2026-11-21",
+   "notified": true
+  },
+  {
+   "name": "AWS re:Invent 2026 Cyber Buffet at Wynn Las Vegas by Agentic Fabriq",
+   "url": "https://luma.com/vz5rewfr",
+   "kind": "meetup",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
    "notified": true
   },
   {
@@ -1786,6 +1140,20 @@
    "notified": true
   },
   {
+   "name": "Miami | Claude Community x doxx.net: Secure your devices and agents",
+   "url": "https://luma.com/claude-qps7",
+   "kind": "meetup",
+   "start": "2026-12-08",
+   "end": "2026-12-09",
+   "city": "Miami",
+   "state": "Florida",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
+   "notified": true
+  },
+  {
    "name": "New York | Claude & Coffee",
    "url": "https://luma.com/claude-d1r0",
    "kind": "meetup",
@@ -2080,6 +1448,20 @@
    "notified": true
   },
   {
+   "name": "The 2027 AI Playbook - Tangible Business Outcomes",
+   "url": "https://luma.com/1bhgtplz",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
+   "notified": true
+  },
+  {
    "name": "\ud835\udde0\ud835\udddc\ud835\uddeb\ud835\udde7\ud835\udde8\ud835\udde5\ud835\uddd8 \ud835\udde2\ud835\uddd9 \ud835\uddd8\ud835\uddeb\ud835\udde3\ud835\uddd8\ud835\udde5\ud835\udde7\ud835\udde6: Researchers. Builders. And Bartenders. (An after-hours mixer)",
    "url": "https://luma.com/4erlgdp9",
    "kind": "meetup",
@@ -2137,6 +1519,20 @@
    "notified": true
   },
   {
+   "name": "San Francisco | Claude & Coffee at Antler",
+   "url": "https://luma.com/claude-sf-coffee",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "city": "San Francisco",
+   "state": "California",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
+   "notified": true
+  },
+  {
    "name": "AI Hackathon: Sales Copilot AI",
    "url": "https://luma.com/SalesCopilotAI",
    "kind": "hackathon",
@@ -2190,6 +1586,20 @@
     "luma"
    ],
    "first_seen": "2026-11-27",
+   "notified": true
+  },
+  {
+   "name": "Detroit | Claude Community x Tavily Build Day",
+   "url": "https://luma.com/claude-detroit-tavily",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "city": "Detroit",
+   "state": "Michigan",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
    "notified": true
   },
   {
@@ -2260,6 +1670,20 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
+   "notified": true
+  },
+  {
+   "name": "Grounds for Discussion",
+   "url": "https://luma.com/aic-at-12-15",
+   "kind": "meetup",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "city": "Athens",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
    "notified": true
   },
   {
@@ -2361,6 +1785,20 @@
    "notified": true
   },
   {
+   "name": "Lenny\u2019s Newsletter Meetup in New York (with free drinks courtesy of PostHog)",
+   "url": "https://luma.com/vynqpjvm",
+   "kind": "meetup",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
+   "notified": true
+  },
+  {
    "name": "n8n Holiday Workflow Showdown Stamford",
    "url": "https://luma.com/n8n-stmfd-261217",
    "kind": "meetup",
@@ -2415,6 +1853,34 @@
     "luma"
    ],
    "first_seen": "2026-11-17",
+   "notified": true
+  },
+  {
+   "name": "Codex Community Meetup: Charlotte, NC",
+   "url": "https://luma.com/6docduad",
+   "kind": "meetup",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "city": "Charlotte",
+   "state": "North Carolina",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
+   "notified": true
+  },
+  {
+   "name": "Los Angeles | Claude for Social Media",
+   "url": "https://luma.com/claude-g9qa",
+   "kind": "meetup",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "city": "Los Angeles",
+   "state": "California",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-03",
    "notified": true
   },
   {
@@ -2711,6 +2177,20 @@
     "luma"
    ],
    "first_seen": "2026-11-06",
+   "notified": true
+  },
+  {
+   "name": "Boilermake XIV",
+   "url": "https://boilermake.org/",
+   "kind": "hackathon",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "city": "West Lafayette",
+   "state": "Indiana",
+   "sources": [
+    "mlh"
+   ],
+   "first_seen": "2026-12-03",
    "notified": true
   },
   {
@@ -3069,6 +2549,20 @@
    "notified": true
   },
   {
+   "name": "x402 {payload} North America",
+   "url": "https://events.linuxfoundation.org/x402-payload-north-america/",
+   "kind": "conference",
+   "start": "2027-02-08",
+   "end": "2027-02-08",
+   "city": "San Francisco",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-03",
+   "notified": true
+  },
+  {
    "name": "AI DevWorld 2027",
    "url": "https://www.developerweek.com/ai-devworld/",
    "kind": "conference",
@@ -3278,7 +2772,8 @@
    "city": "Hollywood",
    "state": "",
    "sources": [
-    "dev.events"
+    "dev.events",
+    "developers.events"
    ],
    "first_seen": "2026-10-06",
    "notified": true
@@ -3592,6 +3087,20 @@
     "mlh"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "AWS Women's Community Summit",
+   "url": "https://awsbayarea.com/community-day/2027-womens-summit/",
+   "kind": "conference",
+   "start": "2027-03-08",
+   "end": "2027-03-08",
+   "city": "San Francisco, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-03",
    "notified": true
   },
   {
@@ -5112,6 +4621,20 @@
     "dev.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "Devopsdays Portland",
+   "url": "https://devopsdays.org/events/2027-portland-or",
+   "kind": "conference",
+   "start": "2027-09-07",
+   "end": "2027-09-08",
+   "city": "Portland, OR",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-03",
    "notified": true
   },
   {
