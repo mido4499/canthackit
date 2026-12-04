@@ -1,7 +1,6 @@
 {
  "https://adahacks-2027.devpost.com/": null,
  "https://algosoup-fde-hackathon.devpost.com/": null,
- "https://amherst-flashpoint-hackathon.devpost.com/": null,
  "https://atmhackathon.devpost.com/": null,
  "https://bearhacks2027.devpost.com/": {
   "city": "Mississauga",
@@ -115,6 +114,7 @@
   "state": "District of Columbia",
   "us": true
  },
+ "https://interloop-ai-hackathon.devpost.com/": null,
  "https://kaya-ai-grand-challenge.devpost.com/": null,
  "https://khe-2027.devpost.com/": {
   "city": "Kent",
@@ -125,6 +125,7 @@
  },
  "https://lancerhacks-x-32290.devpost.com/": null,
  "https://lumahacks.devpost.com/": null,
+ "https://northstar.devpost.com/": null,
  "https://nsh-rpi-2027.devpost.com/": {
   "city": "Troy",
   "end": "2027-01-31T13:15:00.000-05:00",
@@ -163,6 +164,7 @@
   "state": "South Carolina",
   "us": true
  },
+ "https://softcom-27-hackathon.devpost.com/": null,
  "https://spartahack-12.devpost.com/": {
   "city": "East Lansing",
   "end": "2027-02-07T12:00:00.000-05:00",
@@ -170,6 +172,7 @@
   "state": "Michigan",
   "us": true
  },
+ "https://superset-reliable-enterprise.devpost.com/": null,
  "https://svchackathon2027.devpost.com/": {
   "city": "Mount Vernon",
   "end": "2027-05-08T20:00:00.000-04:00",
