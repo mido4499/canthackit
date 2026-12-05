@@ -24,21 +24,6 @@
    "notified": true
   },
   {
-   "name": "AWS re:Invent 2026",
-   "url": "https://dev.events/conferences/aws-re-invent-2026-o9jzz7v8",
-   "kind": "conference",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "city": "Las Vegas",
-   "state": "",
-   "sources": [
-    "dev.events",
-    "luma"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "Agentic AI Foundation ( AAIF ) December Talks",
    "url": "https://luma.com/aaif-seattle",
    "kind": "conference",
@@ -50,119 +35,6 @@
     "developers.events"
    ],
    "first_seen": "2026-10-31",
-   "notified": true
-  },
-  {
-   "name": "giftED26",
-   "url": "https://tagtconference.txgifted.org/",
-   "kind": "conference",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "city": "Houston, TX",
-   "state": "",
-   "sources": [
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "GitHub Social Club Las Vegas",
-   "url": "https://luma.com/GitHubSocialClubVegas",
-   "kind": "meetup",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-14",
-   "notified": true
-  },
-  {
-   "name": "Tech Leader Summit",
-   "url": "https://techleadersummit.io",
-   "kind": "conference",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "city": "Clearwater, FL",
-   "state": "",
-   "sources": [
-    "confs.tech",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "TechLeader Summit",
-   "url": "https://dev.events/conferences/tech-leader-summit-9fx9u6fr",
-   "kind": "conference",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "city": "Clearwater",
-   "state": "",
-   "sources": [
-    "dev.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "Elevate DC Meetup with Microsoft (during NVIDIA GTC!)",
-   "url": "https://luma.com/0mramzgj",
-   "kind": "meetup",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "city": "Washington",
-   "state": "District of Columbia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-19",
-   "notified": true
-  },
-  {
-   "name": "Miami | Claude Mix Lab",
-   "url": "https://luma.com/claude-4vj1",
-   "kind": "meetup",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "city": "Miami",
-   "state": "Florida",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "Cerebras VIP Reception at AWS re:Invent",
-   "url": "https://luma.com/h8ekrq1k",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-10",
-   "notified": true
-  },
-  {
-   "name": "CISO Strategy Salon - AWS ReInvent 2026",
-   "url": "https://luma.com/58m3v3a2",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-09",
    "notified": true
   },
   {
@@ -181,48 +53,6 @@
    "notified": true
   },
   {
-   "name": "Early Biotech Playbook: Fireside Chat with Medicilon",
-   "url": "https://luma.com/tfa6t90v",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "New York",
-   "state": "New York",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-20",
-   "notified": true
-  },
-  {
-   "name": "Founder Fridays: The AI Collective x Unstuck Labs",
-   "url": "https://luma.com/aic-dc-12-4",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Arlington",
-   "state": "Virginia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-13",
-   "notified": true
-  },
-  {
-   "name": "From AI Ideas to Impact: Stories, Growth & a Year-End Celebration (w/ The AI Collective)",
-   "url": "https://luma.com/aic-tr-12-3",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "San Ramon",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-03",
-   "notified": true
-  },
-  {
    "name": "Hack Cats",
    "url": "https://hackkstate.tech/",
    "kind": "hackathon",
@@ -237,48 +67,6 @@
    "notified": true
   },
   {
-   "name": "Kernel Karaoke @ AWS re:Invent",
-   "url": "https://luma.com/xe9bmgr8",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-26",
-   "notified": true
-  },
-  {
-   "name": "Miami | Claude Culture ArtBasel Edition",
-   "url": "https://luma.com/claude-artbasel",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Miami",
-   "state": "Florida",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "North.cloud Private Suite: Golden Knights vs. Utah Mammoth",
-   "url": "https://luma.com/north-hbdj",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-23",
-   "notified": true
-  },
-  {
    "name": "Nucleate PNW x CDL Seattle: Women's Health Research Acceleration Challenge",
    "url": "https://luma.com/8kdgcjkt",
    "kind": "meetup",
@@ -290,20 +78,6 @@
     "luma"
    ],
    "first_seen": "2026-11-09",
-   "notified": true
-  },
-  {
-   "name": "Parse & Play - Happy Hour at Topgolf Las Vegas | AWS re:Invent",
-   "url": "https://luma.com/3r39v98i",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Paradise",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
    "notified": true
   },
   {
@@ -333,20 +107,6 @@
     "developers.events"
    ],
    "first_seen": "2026-10-12",
-   "notified": true
-  },
-  {
-   "name": "Who Let the Agents In? A Private Dinner for Security Leaders",
-   "url": "https://luma.com/lb893wvl",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "city": "Las Vegas",
-   "state": "Nevada",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
    "notified": true
   },
   {
@@ -706,6 +466,34 @@
    "notified": true
   },
   {
+   "name": "NeurIPS 2026 MLxOR Community Coffee (Informal Drop-In)",
+   "url": "https://luma.com/dsmz77t7",
+   "kind": "meetup",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "Open Science Night with the Institute of Foundation Models",
+   "url": "https://luma.com/e47joj97",
+   "kind": "meetup",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "The AI Summit New York 2026",
    "url": "https://newyork.theaisummit.com/",
    "kind": "conference",
@@ -748,6 +536,34 @@
    "notified": true
   },
   {
+   "name": "AAX: Vibe Code Kickback | Build a Little Holiday Spirit with Lovable",
+   "url": "https://luma.com/57wwcxn4",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Sandy Springs",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "AI Circle RL Data & Post-Training Happy Hour",
+   "url": "https://luma.com/vkzx9ylh",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "AI Dinner Club - The AI Collective SLC Edition \u2728",
    "url": "https://luma.com/aic-sl-12-9",
    "kind": "meetup",
@@ -759,6 +575,20 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
+   "notified": true
+  },
+  {
+   "name": "AI for Engineering Software: Private Dinner (NeurIPS Atlanta)",
+   "url": "https://luma.com/l24mrtjq",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -776,6 +606,20 @@
    "notified": true
   },
   {
+   "name": "Builders Night: ATL",
+   "url": "https://luma.com/xudhizgs",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Can We Trust the Grader? Drinks on Evals and Expert Judgment",
    "url": "https://luma.com/7bj9cpmq",
    "kind": "meetup",
@@ -787,6 +631,20 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
+   "notified": true
+  },
+  {
+   "name": "Code, Copilot & Connections",
+   "url": "https://luma.com/auz7ys1j",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -804,6 +662,20 @@
    "notified": true
   },
   {
+   "name": "EvalSci @NeurIPS Atlanta",
+   "url": "https://luma.com/j5o0172g",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Fireworks NeurIPS Happy Hour",
    "url": "https://luma.com/gn7d278g",
    "kind": "meetup",
@@ -815,6 +687,20 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
+   "notified": true
+  },
+  {
+   "name": "Georgia\u2019s Future in AI and Blockchain: A Conversation with Lawmakers",
+   "url": "https://luma.com/jbolta3f",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -860,6 +746,34 @@
    "notified": true
   },
   {
+   "name": "Nebius Basecamp @ NeurIPS Atlanta",
+   "url": "https://luma.com/nebiusneuripsatl",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "NeurIPS Dinner hosted by Goaly AI & Wilson Sonsini",
+   "url": "https://luma.com/wzrsztnr",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Nucleate Rhode Island \u2014 Winter Women's Dinner 2026",
    "url": "https://luma.com/6kjlccan",
    "kind": "meetup",
@@ -871,6 +785,34 @@
     "luma"
    ],
    "first_seen": "2026-11-12",
+   "notified": true
+  },
+  {
+   "name": "Researcher Breakfast with E14 Fund",
+   "url": "https://luma.com/neuripsbfast26",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "Researcher Lunch with E14 Fund and Tessel",
+   "url": "https://luma.com/neuripslunch26",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -902,6 +844,20 @@
    "notified": true
   },
   {
+   "name": "The RSI Social",
+   "url": "https://luma.com/m3503dwb",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "\ud835\udde0\ud835\udddc\ud835\uddeb\ud835\udde7\ud835\udde8\ud835\udde5\ud835\uddd8 \ud835\udde2\ud835\uddd9 \ud835\uddd8\ud835\uddeb\ud835\udde3\ud835\uddd8\ud835\udde5\ud835\udde7\ud835\udde6: Researchers. Builders. And Bartenders. (An after-hours mixer)",
    "url": "https://luma.com/4erlgdp9",
    "kind": "meetup",
@@ -913,6 +869,34 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
+   "notified": true
+  },
+  {
+   "name": "AI Executive Dinner @ NeurIPS Atlanta",
+   "url": "https://luma.com/1o9zifwt",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "AI x Science dinner with Tetherline @ NeurIPs",
+   "url": "https://luma.com/3szay3ry",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -930,6 +914,20 @@
    "notified": true
   },
   {
+   "name": "Beyond the Paper: AI Research Dinner",
+   "url": "https://luma.com/nebius-dqpd",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Codex Community Meetup \u2014 Build Stuff Which Matters",
    "url": "https://luma.com/moifqrhg",
    "kind": "meetup",
@@ -941,6 +939,20 @@
     "luma"
    ],
    "first_seen": "2026-12-01",
+   "notified": true
+  },
+  {
+   "name": "Daytona AI Researchers Dinner - Atlanta, December 2026",
+   "url": "https://luma.com/AI-Researchers-Dinner",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -1001,6 +1013,20 @@
    "notified": true
   },
   {
+   "name": "ARC Prize @ NeurIPS 2026",
+   "url": "https://luma.com/48vcqp6k",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Atlanta | Claude Community x Tavily Build Day",
    "url": "https://luma.com/claude-h4yu",
    "kind": "meetup",
@@ -1040,7 +1066,7 @@
     "luma"
    ],
    "first_seen": "2026-12-04",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Detroit | Claude Community x Tavily Build Day",
@@ -1068,7 +1094,35 @@
     "luma"
    ],
    "first_seen": "2026-12-04",
-   "notified": false
+   "notified": true
+  },
+  {
+   "name": "HUMAN AGENCY IN THE AGE OF AI (In Person - Atlanta)",
+   "url": "https://luma.com/3iscd4i7",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "Interp4Discovery Workshop Social",
+   "url": "https://luma.com/ntv8eome",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
   },
   {
    "name": "Miami | Claude Community \u00d7 Tavily Build Day",
@@ -1082,6 +1136,20 @@
     "luma"
    ],
    "first_seen": "2026-11-26",
+   "notified": true
+  },
+  {
+   "name": "NeurIPS Dinner Social: Human-Agent fLow with MIT and Google Researchers",
+   "url": "https://luma.com/v5hh8375",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -1141,6 +1209,20 @@
    "notified": true
   },
   {
+   "name": "SGLang Meetup at NeurIPS 2026 \u2014 Atlanta",
+   "url": "https://luma.com/sglang-i6wo",
+   "kind": "meetup",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Detroit | Hands-On Claude PM Evals Workshop",
    "url": "https://luma.com/claude-929u",
    "kind": "meetup",
@@ -1152,7 +1234,7 @@
     "luma"
    ],
    "first_seen": "2026-12-04",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Grounds for Discussion",
@@ -1250,6 +1332,20 @@
     "luma"
    ],
    "first_seen": "2026-11-25",
+   "notified": true
+  },
+  {
+   "name": "Atlanta AI Community Holiday Party",
+   "url": "https://luma.com/aic-at-12-17",
+   "kind": "meetup",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "city": "Sandy Springs",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -1423,6 +1519,20 @@
    "notified": true
   },
   {
+   "name": "Where Health Meets Hardware: A Networking Happy Hour",
+   "url": "https://luma.com/health-meets-hardware-happy-hour-ces2027",
+   "kind": "meetup",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "CES 2027 AI MeetUp",
    "url": "https://luma.com/ces2027",
    "kind": "meetup",
@@ -1434,6 +1544,20 @@
     "luma"
    ],
    "first_seen": "2026-11-11",
+   "notified": true
+  },
+  {
+   "name": "CES 2027 \u8131\u53e3\u79c0\u66a8\u534e\u4eba\u521b\u4e1a\u8005\u793e\u4ea4\u4e4b\u591c CES Roast Night & Founder Mixer",
+   "url": "https://luma.com/jt8cipg3",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -1451,6 +1575,20 @@
    "notified": true
   },
   {
+   "name": "Physical & Digital Breakfast @ CES2027 (Friday)",
+   "url": "https://luma.com/ci9v7d63",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "SIDE EVENT DURING CES 2027 = TECH+RODEO+DRINKS",
    "url": "https://luma.com/1y7sj3ve",
    "kind": "meetup",
@@ -1462,6 +1600,34 @@
     "luma"
    ],
    "first_seen": "2026-11-11",
+   "notified": true
+  },
+  {
+   "name": "Waving Entertainment Tech Summit at UNLV Immersive Learning Initiatives | CES 2027",
+   "url": "https://luma.com/aotl4jaw",
+   "kind": "conference",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "Beyond Borders: Deep Tech Go-Global Night | \u65e0\u754c\u51fa\u6d77\uff1aDeep Tech \u521b\u59cb\u4eba\u4e4b\u591c",
+   "url": "https://luma.com/090sm79h",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -1659,7 +1825,7 @@
     "luma"
    ],
    "first_seen": "2026-12-04",
-   "notified": false
+   "notified": true
   },
   {
    "name": "AI Collective x Gauntlet AI | Inside the Gauntlet (w/ The AI Collective)",
@@ -2789,6 +2955,20 @@
    "notified": true
   },
   {
+   "name": "West Michigan M365 Community Day 2027",
+   "url": "https://sessionize.com/west-michigan-m365-community-day-2026-c/",
+   "kind": "conference",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "city": "Grand Rapids, MI",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "BISV Hacks 2027",
    "url": "https://bisv-hacks-2027.devpost.com/",
    "kind": "hackathon",
@@ -3290,6 +3470,20 @@
    "notified": true
   },
   {
+   "name": "Genesys AI 2027",
+   "url": "https://luma.com/uuand2iz",
+   "kind": "conference",
+   "start": "2027-04-21",
+   "end": "2027-04-21",
+   "city": "Chicago, IL",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Postgres Conference 2027",
    "url": "https://postgresconf.org/conferences/2027",
    "kind": "conference",
@@ -3591,6 +3785,20 @@
    "notified": true
   },
   {
+   "name": "BSidesSLC 2027",
+   "url": "https://www.bsidesslc.org/",
+   "kind": "conference",
+   "start": "2027-05-06",
+   "end": "2027-05-07",
+   "city": "Sandy, UT",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
    "name": "Nucleate Rhode Island: Genesis Final Pitch",
    "url": "https://luma.com/ialt86fj",
    "kind": "meetup",
@@ -3602,7 +3810,7 @@
     "luma"
    ],
    "first_seen": "2026-12-04",
-   "notified": false
+   "notified": true
   },
   {
    "name": "SecretCon 2027",
@@ -4100,7 +4308,8 @@
    "city": "Atlanta",
    "state": "",
    "sources": [
-    "dev.events"
+    "dev.events",
+    "developers.events"
    ],
    "first_seen": "2026-10-06",
    "notified": true
@@ -4159,6 +4368,20 @@
     "dev.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "StarWest 2027",
+   "url": "https://starwestconf.com/",
+   "kind": "conference",
+   "start": "2027-09-19",
+   "end": "2027-09-24",
+   "city": "Anaheim, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-05",
    "notified": true
   },
   {
