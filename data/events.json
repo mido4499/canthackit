@@ -38,21 +38,6 @@
    "notified": true
   },
   {
-   "name": "Day of Data and AI - Houston",
-   "url": "https://dayofdata.org/2026-12-05-dayofdata1162/",
-   "kind": "conference",
-   "start": "2026-12-04",
-   "end": "2026-12-05",
-   "city": "Houston, TX",
-   "state": "",
-   "sources": [
-    "dev.events",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "Hack Cats",
    "url": "https://hackkstate.tech/",
    "kind": "hackathon",
@@ -110,35 +95,6 @@
    "notified": true
   },
   {
-   "name": "BSides Birmingham 2026",
-   "url": "https://pretalx.com/bsides-birmingham-2026/",
-   "kind": "conference",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "city": "Birmingham, AL",
-   "state": "",
-   "sources": [
-    "developers.events"
-   ],
-   "first_seen": "2026-10-12",
-   "notified": true
-  },
-  {
-   "name": "Colorado Applied Machine Learning  Mini Conference",
-   "url": "https://dev.events/conferences/colorado-applied-machine-learning-mini-conference-4ql-bzpm",
-   "kind": "conference",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "city": "Denver",
-   "state": "",
-   "sources": [
-    "dev.events",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "DevFest Fresno 2026",
    "url": "https://gdg.community.dev/events/details/google-gdg-fresno-presents-devfest-fresno-2026/cohost-gdg-fresno",
    "kind": "conference",
@@ -150,49 +106,6 @@
     "developers.events"
    ],
    "first_seen": "2026-10-13",
-   "notified": true
-  },
-  {
-   "name": "DevFest Pennsylvania State University 2026",
-   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-pennsylvania-state-university-state-college-united-states-presents-devfest-pennsylvania-state-university-2026/",
-   "kind": "conference",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "city": "State College, PA",
-   "state": "",
-   "sources": [
-    "developers.events"
-   ],
-   "first_seen": "2026-12-02",
-   "notified": true
-  },
-  {
-   "name": "DevFestMN",
-   "url": "https://devfest.mn",
-   "kind": "conference",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "city": "Minneapolis, MN",
-   "state": "",
-   "sources": [
-    "confs.tech",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-12",
-   "notified": true
-  },
-  {
-   "name": "LAUNCH WKND feat. Lovable and Vernon & Friends (w/ The AI Collective)",
-   "url": "https://luma.com/aic-ch-12-5",
-   "kind": "meetup",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "city": "Richmond",
-   "state": "Virginia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-18",
    "notified": true
   },
   {
@@ -1531,6 +1444,20 @@
    ],
    "first_seen": "2026-12-05",
    "notified": true
+  },
+  {
+   "name": "Asan Tech Global Forum 2027 in Las Vegas | Asan\u2013Nevada Tech Partnership | CES 2027",
+   "url": "https://luma.com/wv0kf94c",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-06",
+   "notified": false
   },
   {
    "name": "CES 2027 AI MeetUp",

@@ -28,9 +28,9 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**315 upcoming events**: 56 hackathons, 159 conferences and 100 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**310 upcoming events**: 56 hackathons, 154 conferences and 100 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 5, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 6, 2026.</sub>
 
 ### 🆕 Just announced (65 this week)
 
@@ -41,17 +41,16 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [Boilermake XIV](https://boilermake.org/) | Jan 22⁠–⁠24 | West Lafayette, Indiana | Hackathon |
 | [Mango Hacks](https://mangohacks.ecily.org) | Jan 23 | Pleasanton, California | Hackathon |
 | [Code for Change](https://code-4-change.com/) | Jan 30⁠–⁠31 | Gainesville, Florida | Hackathon |
-| [DevFest Pennsylvania State University 2026](https://gdg.community.dev/events/details/google-gdg-on-campus-pennsylvania-state-university-state-college-united-states-presents-devfest-pennsylvania-state-university-2026/) | Dec 5 | State College, PA | Conference |
 | [Waving Entertainment Tech Summit at UNLV Immersive Learning Initiatives \| CES 2027](https://luma.com/aotl4jaw) | Jan 8 | Las Vegas, Nevada | Conference |
 | [x402 {payload} North America](https://events.linuxfoundation.org/x402-payload-north-america/) | Feb 8 | San Francisco | Conference |
 | [AWS Women's Community Summit](https://awsbayarea.com/community-day/2027-womens-summit/) | Mar 8 | San Francisco, CA | Conference |
 | [West Michigan M365 Community Day 2027](https://sessionize.com/west-michigan-m365-community-day-2026-c/) | Mar 25 | Grand Rapids, MI | Conference |
+| [PGDay Boston 2027](https://2027.pgdayboston.org/) | Apr 10 | Boston, MA | Conference |
 
 ### 🏁 Next hackathons
 
 | Event | When | Where |
 |---|---|---|
-| [Mango Hacks](https://mangohacks.ecily.org) | Dec 5⁠–⁠6 | Pleasanton, California |
 | [AI Hackathon: Sales Copilot AI](https://luma.com/SalesCopilotAI) | Dec 12⁠–⁠13 | San Francisco, California |
 | [Vibe Code Animated Maps](https://vibecode-animated-maps.devpost.com/) | Dec 20 | South Plainfield, New Jersey |
 | [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA |
@@ -61,6 +60,7 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [QWER Hacks](https://www.qwerhacks.com/) | Jan 16⁠–⁠17 | Los Angeles, CA |
 | [Boilermake XIV](https://boilermake.org/) | Jan 22⁠–⁠24 | West Lafayette, Indiana |
 | [Hoya Hacks 2027](https://hoya-hacks-2027.devpost.com/) | Jan 22⁠–⁠24 | Washington, District of Columbia |
+| [Earth Hacks 2027](https://earthhacks.dev) | Jan 23⁠–⁠24 | San Francisco, California |
 <!-- upcoming-events:end -->
 
 ## 📬 Get new events by email
