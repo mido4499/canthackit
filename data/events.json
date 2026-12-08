@@ -109,7 +109,7 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Miami | Claude Community x doxx.net: Secure your devices and agents",
@@ -613,7 +613,7 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
-   "notified": false
+   "notified": true
   },
   {
    "name": "The 2027 AI Playbook - Tangible Business Outcomes",
@@ -700,6 +700,20 @@
    "notified": true
   },
   {
+   "name": "Benchmark Night: Rooftop Edition \u00b7 NeurIPS 2026 Atlanta",
+   "url": "https://luma.com/8mo70ybq",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": true
+  },
+  {
    "name": "Beyond the Paper: AI Research Dinner",
    "url": "https://luma.com/nebius-dqpd",
    "kind": "meetup",
@@ -782,7 +796,21 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
-   "notified": false
+   "notified": true
+  },
+  {
+   "name": "AI and Future of Finance at NeurIPS Atlanta",
+   "url": "https://luma.com/srcmm37y",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": true
   },
   {
    "name": "AI Hackathon: Sales Copilot AI",
@@ -1118,7 +1146,21 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
-   "notified": false
+   "notified": true
+  },
+  {
+   "name": "Codex Community Meetup - Chicago Pre-holiday Kickoff\ud83c\udf89",
+   "url": "https://luma.com/diqyaqn1",
+   "kind": "meetup",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "city": "Chicago",
+   "state": "Illinois",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": true
   },
   {
    "name": "Demo Night (w/ The AI Collective)",
@@ -1290,6 +1332,20 @@
    "notified": true
   },
   {
+   "name": "Year-End Claude RWD Quant Celebration",
+   "url": "https://luma.com/claude-9b23",
+   "kind": "meetup",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": true
+  },
+  {
    "name": "Founders Holiday Mixer (w/ The AI Collective)",
    "url": "https://luma.com/aic-ny-12-22",
    "kind": "meetup",
@@ -1330,7 +1386,7 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
-   "notified": false
+   "notified": true
   },
   {
    "name": "B2B Creators & Tech Marketers Social",
@@ -1344,7 +1400,7 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Global Hardware Festival in Las Vegas 2027",
@@ -1386,7 +1442,7 @@
     "luma"
    ],
    "first_seen": "2026-12-06",
-   "notified": false
+   "notified": true
   },
   {
    "name": "CES 2027 AI MeetUp",
@@ -1442,7 +1498,7 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Physical & Digital Breakfast @ CES2027 (Friday)",
