@@ -10,20 +10,6 @@
  ],
  "events": [
   {
-   "name": "2026-2027 Fall ESE Senior Design",
-   "url": "https://ese4500f26.devpost.com/",
-   "kind": "hackathon",
-   "start": "2026-09-22",
-   "end": "2026-12-07",
-   "city": "Philadelphia",
-   "state": "Pennsylvania",
-   "sources": [
-    "devpost"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "Agentic AI Foundation ( AAIF ) December Talks",
    "url": "https://luma.com/aaif-seattle",
    "kind": "conference",
@@ -35,147 +21,6 @@
     "developers.events"
    ],
    "first_seen": "2026-10-31",
-   "notified": true
-  },
-  {
-   "name": "Hack Cats",
-   "url": "https://hackkstate.tech/",
-   "kind": "hackathon",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "city": "Manhattan",
-   "state": "Kansas",
-   "sources": [
-    "mlh"
-   ],
-   "first_seen": "2026-10-30",
-   "notified": true
-  },
-  {
-   "name": "Nucleate PNW x CDL Seattle: Women's Health Research Acceleration Challenge",
-   "url": "https://luma.com/8kdgcjkt",
-   "kind": "meetup",
-   "start": "2026-12-04",
-   "end": "2026-12-07",
-   "city": "Seattle",
-   "state": "Washington",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-09",
-   "notified": true
-  },
-  {
-   "name": "PAX Unplugged",
-   "url": "https://dev.events/conferences/pax-unplugged-z-vqbtq6",
-   "kind": "conference",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "city": "Philadelphia",
-   "state": "",
-   "sources": [
-    "dev.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "PyConf",
-   "url": "https://pyconf.org",
-   "kind": "conference",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "city": "San Francisco, CA",
-   "state": "",
-   "sources": [
-    "confs.tech",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-12",
-   "notified": true
-  },
-  {
-   "name": "DevFest Fresno 2026",
-   "url": "https://gdg.community.dev/events/details/google-gdg-fresno-presents-devfest-fresno-2026/cohost-gdg-fresno",
-   "kind": "conference",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "city": "Fresno, CA",
-   "state": "",
-   "sources": [
-    "developers.events"
-   ],
-   "first_seen": "2026-10-13",
-   "notified": true
-  },
-  {
-   "name": "Mango Hacks",
-   "url": "https://mangohacks.ecily.org",
-   "kind": "hackathon",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "city": "Pleasanton",
-   "state": "California",
-   "sources": [
-    "hackclub"
-   ],
-   "first_seen": "2026-10-24",
-   "notified": true
-  },
-  {
-   "name": "San Francisco | Claude Community x Release Before Ready",
-   "url": "https://luma.com/clauderbr",
-   "kind": "meetup",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "city": "San Francisco",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-17",
-   "notified": true
-  },
-  {
-   "name": "DistrictCon",
-   "url": "https://www.districtcon.org/",
-   "kind": "conference",
-   "start": "2026-12-06",
-   "end": "2026-12-07",
-   "city": "Washington, DC",
-   "state": "",
-   "sources": [
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "Nucleate PNW x CDL Seattle: Women's Health Research Acceleration Challenge Pitch Day",
-   "url": "https://luma.com/j9xrusc6",
-   "kind": "meetup",
-   "start": "2026-12-06",
-   "end": "2026-12-07",
-   "city": "Seattle",
-   "state": "Washington",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-13",
-   "notified": true
-  },
-  {
-   "name": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
-   "url": "https://luma.com/claude-9us2",
-   "kind": "meetup",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "city": "San Francisco",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
    "notified": true
   },
   {
@@ -251,6 +96,20 @@
    ],
    "first_seen": "2026-11-25",
    "notified": true
+  },
+  {
+   "name": "Lenny\u2019s Newsletter Meetup in Asheville (with free drinks courtesy of PostHog)",
+   "url": "https://luma.com/e4m7nhmz",
+   "kind": "meetup",
+   "start": "2026-12-08",
+   "end": "2026-12-09",
+   "city": "Asheville",
+   "state": "North Carolina",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": false
   },
   {
    "name": "Miami | Claude Community x doxx.net: Secure your devices and agents",
@@ -743,6 +602,20 @@
    "notified": true
   },
   {
+   "name": "Supabase Builder Day \u00d7 Codex Community: New York City",
+   "url": "https://luma.com/supabase-builder-day-new-york-city",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": false
+  },
+  {
    "name": "The 2027 AI Playbook - Tangible Business Outcomes",
    "url": "https://luma.com/1bhgtplz",
    "kind": "meetup",
@@ -896,6 +769,20 @@
    ],
    "first_seen": "2026-12-03",
    "notified": true
+  },
+  {
+   "name": "Supabase Builder Day \u00d7 Codex Community: San Francisco",
+   "url": "https://luma.com/supabase-builder-day-san-francisco",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "city": "San Francisco",
+   "state": "California",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": false
   },
   {
    "name": "AI Hackathon: Sales Copilot AI",
@@ -1220,6 +1107,20 @@
    "notified": true
   },
   {
+   "name": "Agent Demo Night (w/ The AI Collective)",
+   "url": "https://luma.com/aic-at-12-16",
+   "kind": "meetup",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "city": "Alpharetta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": false
+  },
+  {
    "name": "Demo Night (w/ The AI Collective)",
    "url": "https://luma.com/aic-ha-12-24",
    "kind": "meetup",
@@ -1418,6 +1319,34 @@
    "notified": true
   },
   {
+   "name": "AI Show & Tell (w/ The AI Collective)",
+   "url": "https://luma.com/aic-cl-1-7",
+   "kind": "meetup",
+   "start": "2027-01-07",
+   "end": "2027-01-08",
+   "city": "Akron",
+   "state": "Ohio",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": false
+  },
+  {
+   "name": "B2B Creators & Tech Marketers Social",
+   "url": "https://luma.com/8em6ogxj",
+   "kind": "meetup",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": false
+  },
+  {
    "name": "Global Hardware Festival in Las Vegas 2027",
    "url": "https://luma.com/hardware-festival",
    "kind": "meetup",
@@ -1500,6 +1429,20 @@
    ],
    "first_seen": "2026-11-11",
    "notified": true
+  },
+  {
+   "name": "OrionStar Freedom Night @CES",
+   "url": "https://luma.com/jzkpiuak",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-08",
+   "notified": false
   },
   {
    "name": "Physical & Digital Breakfast @ CES2027 (Friday)",

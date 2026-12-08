@@ -30,6 +30,7 @@
  "https://circuitbreak-2026.devpost.com/": null,
  "https://civic-hacks-2027-32027.devpost.com/": null,
  "https://columbia-devfest-2027.devpost.com/": null,
+ "https://defy-27.devpost.com/": null,
  "https://developerweek-2027-hackathon.devpost.com/": {
   "city": "Santa Clara",
   "end": "2027-02-11T13:00:00.000-05:00",
@@ -54,13 +55,6 @@
  "https://devnetwork-api-hackathon-2027.devpost.com/": null,
  "https://dragonhacks-2027.devpost.com/": null,
  "https://eaglehacks2027.devpost.com/": null,
- "https://ese4500f26.devpost.com/": {
-  "city": "Philadelphia",
-  "end": "2026-12-07T17:00:00.000-05:00",
-  "start": "2026-09-22T18:00:00.000-04:00",
-  "state": "Pennsylvania",
-  "us": true
- },
  "https://firebird-hacks-32077.devpost.com/": null,
  "https://forgehacks-biztech.devpost.com/": null,
  "https://goathacks-2027.devpost.com/": {
@@ -93,7 +87,6 @@
   "us": true
  },
  "https://hacktcnj-2027.devpost.com/": null,
- "https://hackthewaveform.devpost.com/": null,
  "https://hackuncp-2027.devpost.com/": null,
  "https://hackva27.devpost.com/": null,
  "https://henhacks2027.devpost.com/": null,
@@ -121,6 +114,7 @@
  },
  "https://lancerhacks-x-32290.devpost.com/": null,
  "https://lumahacks.devpost.com/": null,
+ "https://miami-ai-hackathon.devpost.com/": null,
  "https://nsh-rpi-2027.devpost.com/": {
   "city": "Troy",
   "end": "2027-01-31T13:15:00.000-05:00",
@@ -143,13 +137,6 @@
   "start": "2027-02-20T14:00:00.000-05:00",
   "state": "Nevada",
   "us": true
- },
- "https://revolution-mty2026.devpost.com/": {
-  "city": "Monterrey",
-  "end": "2026-12-06T17:00:00.000-05:00",
-  "start": "2026-12-05T12:00:00.000-05:00",
-  "state": "Nuevo Le\u00f3n",
-  "us": false
  },
  "https://sc-quantathon-v4.devpost.com/": {
   "city": "Clemson",
@@ -204,7 +191,6 @@
   "us": true
  },
  "https://visionhacks.devpost.com/": null,
- "https://whrac.devpost.com/": null,
  "https://wics-geaux-hack-2027.devpost.com/": null,
  "https://youtube-automation-hackathon.devpost.com/": {
   "city": "Vancouver",
