@@ -40,20 +40,6 @@
    "notified": true
   },
   {
-   "name": "Gartner Identity & Access Management Summit",
-   "url": "https://dev.events/conferences/gartner-identity-and-access-management-summit-0tmnvzg3",
-   "kind": "conference",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "city": "Las Vegas",
-   "state": "",
-   "sources": [
-    "dev.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "Convergence 2026",
    "url": "https://dev.events/conferences/convergence-2026-lhz-vler",
    "kind": "conference",
@@ -68,92 +54,6 @@
    "notified": true
   },
   {
-   "name": "Conversations Roadshow: New York by CTO Craft",
-   "url": "https://conversations.ctocraft.com/new-york",
-   "kind": "conference",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "city": "New York, NY",
-   "state": "",
-   "sources": [
-    "confs.tech",
-    "dev.events",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "Holiday Mixer (w/ The AI Collective)",
-   "url": "https://luma.com/aic-toledo-holiday-mixer",
-   "kind": "meetup",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "city": "Toledo",
-   "state": "Ohio",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
-   "name": "Lenny\u2019s Newsletter Meetup in Asheville (with free drinks courtesy of PostHog)",
-   "url": "https://luma.com/e4m7nhmz",
-   "kind": "meetup",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "city": "Asheville",
-   "state": "North Carolina",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-08",
-   "notified": true
-  },
-  {
-   "name": "Miami | Claude Community x doxx.net: Secure your devices and agents",
-   "url": "https://luma.com/claude-qps7",
-   "kind": "meetup",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "city": "Miami",
-   "state": "Florida",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-03",
-   "notified": true
-  },
-  {
-   "name": "New York | Claude & Coffee",
-   "url": "https://luma.com/claude-d1r0",
-   "kind": "meetup",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "city": "New York",
-   "state": "New York",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-02",
-   "notified": true
-  },
-  {
-   "name": "Prompt and Connect (w/ The AI Collective)",
-   "url": "https://luma.com/aic-at-12-8",
-   "kind": "meetup",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "city": "Sandy Springs",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-19",
-   "notified": true
-  },
-  {
    "name": "AI Hype vs Reality and Governance (w/ The AI Collective)",
    "url": "https://luma.com/aic-in-12-9",
    "kind": "meetup",
@@ -165,20 +65,6 @@
     "luma"
    ],
    "first_seen": "2026-11-13",
-   "notified": true
-  },
-  {
-   "name": "AI Infra Summit 6",
-   "url": "https://aiinfra.live/",
-   "kind": "conference",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "city": "San Francisco, CA",
-   "state": "",
-   "sources": [
-    "developers.events"
-   ],
-   "first_seen": "2026-10-24",
    "notified": true
   },
   {
@@ -207,48 +93,6 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "Claude Community x Apify | Claude Holiday Build Day",
-   "url": "https://luma.com/claudesf",
-   "kind": "meetup",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "city": "San Francisco",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-19",
-   "notified": true
-  },
-  {
-   "name": "Codex Community Meetup \u2013 San Diego",
-   "url": "https://luma.com/hs5lcexw",
-   "kind": "meetup",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "city": "San Diego",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "NeurIPS 2026 MLxOR Community Coffee (Informal Drop-In)",
-   "url": "https://luma.com/dsmz77t7",
-   "kind": "meetup",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
    "notified": true
   },
   {
@@ -285,20 +129,6 @@
    "kind": "meetup",
    "start": "2026-12-09",
    "end": "2026-12-10",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
-   "name": "WiML Workshop @ NeurIPS 2026: Atlanta",
-   "url": "https://luma.com/586it7lm",
-   "kind": "meetup",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
    "city": "Atlanta",
    "state": "Georgia",
    "sources": [
@@ -473,6 +303,20 @@
     "luma"
    ],
    "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "Google's Happy Hour: OSS Model Co-Design On TPUs",
+   "url": "https://luma.com/y9bx9g1j",
+   "kind": "meetup",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -756,6 +600,20 @@
    "notified": true
   },
   {
+   "name": "Foundation AI | NeurIPS 2026 Research Lunch",
+   "url": "https://luma.com/97b50hsl",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "KCD Florida",
    "url": "https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/",
    "kind": "conference",
@@ -768,6 +626,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "Researchers Dinner at NeurIPS Atlanta with Poindexter Labs",
+   "url": "https://luma.com/xjr5qoh5",
+   "kind": "meetup",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -967,6 +839,20 @@
    "notified": true
   },
   {
+   "name": "Multi-Modal Mixer with Playground AI @ NeurIPS Atlanta",
+   "url": "https://luma.com/7w9y1h8b",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "NeurIPS Dinner Social: Human-Agent fLow with MIT and Google Researchers",
    "url": "https://luma.com/v5hh8375",
    "kind": "meetup",
@@ -978,6 +864,20 @@
     "luma"
    ],
    "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "New York | Claude Community x Tavily Build Day",
+   "url": "https://luma.com/claude-uryj",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -1034,6 +934,20 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
+   "notified": true
+  },
+  {
+   "name": "The AI Wrap-Up: Demos & Networking",
+   "url": "https://luma.com/aic-si-12-12",
+   "kind": "meetup",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "city": "College Park",
+   "state": "Maryland",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -1259,6 +1173,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "Agent Security (w/ The AI Collective)",
+   "url": "https://luma.com/aic-ch-12-19",
+   "kind": "meetup",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "city": "Chattanooga",
+   "state": "Tennessee",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -1515,6 +1443,20 @@
    "notified": true
   },
   {
+   "name": "Robotics & Embodied AI Mixer @CES 2027",
+   "url": "https://luma.com/rg8y8z7w",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "SIDE EVENT DURING CES 2027 = TECH+RODEO+DRINKS",
    "url": "https://luma.com/1y7sj3ve",
    "kind": "meetup",
@@ -1754,6 +1696,20 @@
    "notified": true
   },
   {
+   "name": "Modern Mentorship: Building Your Network",
+   "url": "https://luma.com/nucleate-ka3k",
+   "kind": "meetup",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "city": "Pittsburgh",
+   "state": "Pennsylvania",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "AI Collective x Gauntlet AI | Inside the Gauntlet (w/ The AI Collective)",
    "url": "https://luma.com/aic-gauntlet-nov10",
    "kind": "meetup",
@@ -1990,6 +1946,20 @@
     "devpost"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "TAMUhack 2027",
+   "url": "https://th27.tamuhack.org/",
+   "kind": "hackathon",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "city": "College Station",
+   "state": "TX",
+   "sources": [
+    "mlh"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -3142,6 +3112,20 @@
    "notified": true
   },
   {
+   "name": "Hello AI San Francisco \u2014 Hands-On Working Conference for Operators & Builders",
+   "url": "https://luma.com/aic-sf-4-8",
+   "kind": "conference",
+   "start": "2027-04-08",
+   "end": "2027-04-09",
+   "city": "San Francisco",
+   "state": "California",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "HackKU27",
    "url": "https://www.hackku.org/",
    "kind": "hackathon",
@@ -3711,6 +3695,20 @@
    "notified": true
   },
   {
+   "name": "Women in Data Science Puget Sound 2027 Conference",
+   "url": "https://widspugetsound.org/",
+   "kind": "conference",
+   "start": "2027-05-05",
+   "end": "2027-05-05",
+   "city": "Washington, DC",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "BSidesSLC 2027",
    "url": "https://www.bsidesslc.org/",
    "kind": "conference",
@@ -4226,6 +4224,20 @@
    "notified": true
   },
   {
+   "name": "Nucleate Global Summit 2027",
+   "url": "https://luma.com/nucleate-summit-2027",
+   "kind": "conference",
+   "start": "2027-08-16",
+   "end": "2027-08-18",
+   "city": "Quincy",
+   "state": "Massachusetts",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "RenderATL",
    "url": "https://dev.events/conferences/render-atl-7f6-kley",
    "kind": "conference",
@@ -4283,6 +4295,20 @@
    "notified": true
   },
   {
+   "name": "DjangoCon US 2027",
+   "url": "https://2027.djangocon.us",
+   "kind": "conference",
+   "start": "2027-09-13",
+   "end": "2027-09-17",
+   "city": "Riverside, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "FinovateFall",
    "url": "https://dev.events/conferences/finovate-fall-ictxrygf",
    "kind": "conference",
@@ -4294,6 +4320,20 @@
     "dev.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "Texas Linux Fest 2027",
+   "url": "https://www.texaslinuxfest.org",
+   "kind": "conference",
+   "start": "2027-09-17",
+   "end": "2027-09-18",
+   "city": "Austin, TX",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -4325,6 +4365,20 @@
    "notified": true
   },
   {
+   "name": "OCP Global Summit 2027",
+   "url": "https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit",
+   "kind": "conference",
+   "start": "2027-10-04",
+   "end": "2027-10-07",
+   "city": "San Francisco, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-10",
+   "notified": true
+  },
+  {
    "name": "PyTorch Conference 2027",
    "url": "https://events.linuxfoundation.org/pytorch-conference-2027/",
    "kind": "conference",
@@ -4337,6 +4391,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "All Things Open 2027",
+   "url": "https://allthingsopen.org/events/all-things-open-2027",
+   "kind": "conference",
+   "start": "2027-10-17",
+   "end": "2027-10-19",
+   "city": "Raleigh, NC",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-10",
    "notified": true
   },
   {

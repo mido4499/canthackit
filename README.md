@@ -28,24 +28,24 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**310 upcoming events**: 53 hackathons, 150 conferences and 107 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**315 upcoming events**: 54 hackathons, 154 conferences and 107 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 8, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 10, 2026.</sub>
 
-### 🆕 Just announced (74 this week)
+### 🆕 Just announced (65 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
-| [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA | Hackathon |
-| [DataHacks](https://datahacks.ds3ucsd.com) | Jan 16⁠–⁠17 | La Jolla, California | Hackathon |
-| [Boilermake XIV](https://boilermake.org/) | Jan 22⁠–⁠24 | West Lafayette, Indiana | Hackathon |
-| [Mango Hacks](https://mangohacks.ecily.org) | Jan 23 | Pleasanton, California | Hackathon |
-| [Code for Change](https://code-4-change.com/) | Jan 30⁠–⁠31 | Gainesville, Florida | Hackathon |
+| [TAMUhack 2027](https://th27.tamuhack.org/) | Jan 30⁠–⁠31 | College Station, TX | Hackathon |
 | [Waving Entertainment Tech Summit at UNLV Immersive Learning Initiatives \| CES 2027](https://luma.com/aotl4jaw) | Jan 8 | Las Vegas, Nevada | Conference |
-| [x402 {payload} North America](https://events.linuxfoundation.org/x402-payload-north-america/) | Feb 8 | San Francisco | Conference |
-| [AWS Women's Community Summit](https://awsbayarea.com/community-day/2027-womens-summit/) | Mar 8 | San Francisco, CA | Conference |
 | [West Michigan M365 Community Day 2027](https://sessionize.com/west-michigan-m365-community-day-2026-c/) | Mar 25 | Grand Rapids, MI | Conference |
-| [PGDay Boston 2027](https://2027.pgdayboston.org/) | Apr 10 | Boston, MA | Conference |
+| [Hello AI San Francisco — Hands-On Working Conference for Operators & Builders](https://luma.com/aic-sf-4-8) | Apr 8⁠–⁠9 | San Francisco, California | Conference |
+| [Genesys AI 2027](https://luma.com/uuand2iz) | Apr 21 | Chicago, IL | Conference |
+| [Women in Data Science Puget Sound 2027 Conference](https://widspugetsound.org/) | May 5 | Washington, DC | Conference |
+| [BSidesSLC 2027](https://www.bsidesslc.org/) | May 6⁠–⁠7 | Sandy, UT | Conference |
+| [Nucleate Global Summit 2027](https://luma.com/nucleate-summit-2027) | Aug 16⁠–⁠18 | Quincy, Massachusetts | Conference |
+| [DjangoCon US 2027](https://2027.djangocon.us) | Sep 13⁠–⁠17 | Riverside, CA | Conference |
+| [Texas Linux Fest 2027](https://www.texaslinuxfest.org) | Sep 17⁠–⁠18 | Austin, TX | Conference |
 
 ### 🏁 Next hackathons
 
