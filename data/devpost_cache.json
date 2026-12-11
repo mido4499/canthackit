@@ -71,7 +71,6 @@
   "state": "California",
   "us": true
  },
- "https://hack-city-gdgc-batna.devpost.com/": null,
  "https://hack-peel.devpost.com/": {
   "city": "Mississauga",
   "end": "2026-12-13T16:00:00.000-05:00",
@@ -117,7 +116,6 @@
  },
  "https://lancerhacks-x-32290.devpost.com/": null,
  "https://lumahacks.devpost.com/": null,
- "https://miami-ai-hackathon.devpost.com/": null,
  "https://nsh-rpi-2027.devpost.com/": {
   "city": "Troy",
   "end": "2027-01-31T13:15:00.000-05:00",
@@ -177,7 +175,6 @@
   "state": "California",
   "us": true
  },
- "https://tether-caribe-hack-2026.devpost.com/": null,
  "https://ticket-to-hack.devpost.com/": {
   "city": "University of Virginia",
   "end": "2027-02-28T17:00:00.000-05:00",
@@ -186,7 +183,6 @@
   "us": true
  },
  "https://u-tec-hackathon-gamma.devpost.com/": null,
- "https://ucl-legal-tech-hackathon.devpost.com/": null,
  "https://vandyhacks-xiii.devpost.com/": null,
  "https://vibecode-animated-maps.devpost.com/": {
   "city": "South Plainfield",
