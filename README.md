@@ -28,24 +28,24 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**301 upcoming events**: 54 hackathons, 152 conferences and 95 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**280 upcoming events**: 54 hackathons, 150 conferences and 76 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 11, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 12, 2026.</sub>
 
-### 🆕 Just announced (58 this week)
+### 🆕 Just announced (28 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [TAMUhack 2027](https://th27.tamuhack.org/) | Jan 30⁠–⁠31 | College Station, TX | Hackathon |
-| [Waving Entertainment Tech Summit at UNLV Immersive Learning Initiatives \| CES 2027](https://luma.com/aotl4jaw) | Jan 8 | Las Vegas, Nevada | Conference |
-| [West Michigan M365 Community Day 2027](https://sessionize.com/west-michigan-m365-community-day-2026-c/) | Mar 25 | Grand Rapids, MI | Conference |
 | [Hello AI San Francisco — Hands-On Working Conference for Operators & Builders](https://luma.com/aic-sf-4-8) | Apr 8⁠–⁠9 | San Francisco, California | Conference |
-| [Genesys AI 2027](https://luma.com/uuand2iz) | Apr 21 | Chicago, IL | Conference |
 | [Women in Data Science Puget Sound 2027 Conference](https://widspugetsound.org/) | May 5 | Washington, DC | Conference |
-| [BSidesSLC 2027](https://www.bsidesslc.org/) | May 6⁠–⁠7 | Sandy, UT | Conference |
 | [Nucleate Global Summit 2027](https://luma.com/nucleate-summit-2027) | Aug 16⁠–⁠18 | Quincy, Massachusetts | Conference |
 | [DjangoCon US 2027](https://2027.djangocon.us) | Sep 13⁠–⁠17 | Riverside, CA | Conference |
 | [Texas Linux Fest 2027](https://www.texaslinuxfest.org) | Sep 17⁠–⁠18 | Austin, TX | Conference |
+| [OCP Global Summit 2027](https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit) | Oct 4⁠–⁠7 | San Francisco, CA | Conference |
+| [All Things Open 2027](https://allthingsopen.org/events/all-things-open-2027) | Oct 17⁠–⁠19 | Raleigh, NC | Conference |
+| [AI and Future of Finance at NeurIPS Atlanta](https://luma.com/srcmm37y) | Dec 12⁠–⁠13 | Atlanta, Georgia | Meetup |
+| [Multi-Modal Mixer with Playground AI @ NeurIPS Atlanta](https://luma.com/7w9y1h8b) | Dec 12 | Atlanta, Georgia | Meetup |
 
 ### 🏁 Next hackathons
 
