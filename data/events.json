@@ -24,76 +24,6 @@
    "notified": true
   },
   {
-   "name": "Nebius Basecamp @ NeurIPS Atlanta",
-   "url": "https://luma.com/nebiusneuripsatl",
-   "kind": "meetup",
-   "start": "2026-12-10",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "AI x Science dinner with Tetherline @ NeurIPs",
-   "url": "https://luma.com/3szay3ry",
-   "kind": "meetup",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "ALICE x AI Circle | NeurIPS Atlanta Private Dinner & Expert Panel: Trust at Scale",
-   "url": "https://luma.com/ai-9yem",
-   "kind": "meetup",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "Beyond the Paper: AI Research Dinner",
-   "url": "https://luma.com/nebius-dqpd",
-   "kind": "meetup",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "Daytona AI Researchers Dinner - Atlanta, December 2026",
-   "url": "https://luma.com/AI-Researchers-Dinner",
-   "kind": "meetup",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
    "name": "AI and Future of Finance at NeurIPS Atlanta",
    "url": "https://luma.com/srcmm37y",
    "kind": "meetup",
@@ -122,109 +52,11 @@
    "notified": true
   },
   {
-   "name": "Alchedata \u00d7 Keenable \u2014 NeurIPS Atlanta Happy Hour",
-   "url": "https://luma.com/dtqslku8",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
    "name": "ARC Prize @ NeurIPS 2026",
    "url": "https://luma.com/48vcqp6k",
    "kind": "meetup",
    "start": "2026-12-12",
    "end": "2026-12-13",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "Atlanta | Claude Community x Tavily Build Day",
-   "url": "https://luma.com/claude-h4yu",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-02",
-   "notified": true
-  },
-  {
-   "name": "Austin | Claude Community \u00d7 Tavily Build Day",
-   "url": "https://luma.com/claude-s10y",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Austin",
-   "state": "Texas",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-27",
-   "notified": true
-  },
-  {
-   "name": "Chicago | Claude Community x Tavily Build Day",
-   "url": "https://luma.com/claude-zrbb",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Chicago",
-   "state": "Illinois",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-04",
-   "notified": true
-  },
-  {
-   "name": "Detroit | Claude Community x Tavily Build Day",
-   "url": "https://luma.com/claude-detroit-tavily",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Detroit",
-   "state": "Michigan",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-03",
-   "notified": true
-  },
-  {
-   "name": "Durham | Claude Community x Tavily Build Day",
-   "url": "https://luma.com/claude-3xkc",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Cary",
-   "state": "North Carolina",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-04",
-   "notified": true
-  },
-  {
-   "name": "HUMAN AGENCY IN THE AGE OF AI (In Person - Atlanta)",
-   "url": "https://luma.com/3iscd4i7",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
    "city": "Atlanta",
    "state": "Georgia",
    "sources": [
@@ -248,34 +80,6 @@
    "notified": true
   },
   {
-   "name": "Miami | Claude Community \u00d7 Tavily Build Day",
-   "url": "https://luma.com/claude-0cet",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Miami",
-   "state": "Florida",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-26",
-   "notified": true
-  },
-  {
-   "name": "Multi-Modal Mixer with Playground AI @ NeurIPS Atlanta",
-   "url": "https://luma.com/7w9y1h8b",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-10",
-   "notified": true
-  },
-  {
    "name": "NeurIPS Dinner Social: Human-Agent fLow with MIT and Google Researchers",
    "url": "https://luma.com/v5hh8375",
    "kind": "meetup",
@@ -287,90 +91,6 @@
     "luma"
    ],
    "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "New York | Claude Community x Tavily Build Day",
-   "url": "https://luma.com/claude-uryj",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "New York",
-   "state": "New York",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-10",
-   "notified": true
-  },
-  {
-   "name": "Orange County | Claude Community x Tavily Build Day",
-   "url": "https://luma.com/claude-oc-tavily",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Irvine",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-26",
-   "notified": true
-  },
-  {
-   "name": "Poker Night for B2B Founders",
-   "url": "https://luma.com/b2b-founders-poker",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "San Francisco",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-20",
-   "notified": true
-  },
-  {
-   "name": "San Francisco | Claude Code Build Day",
-   "url": "https://luma.com/claude-exgt",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "San Francisco",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
-   "name": "Seattle | Claude Community x Tavily Build Day",
-   "url": "https://luma.com/claude-74no",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Seattle",
-   "state": "Washington",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "The AI Wrap-Up: Demos & Networking",
-   "url": "https://luma.com/aic-si-12-12",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "College Park",
-   "state": "Maryland",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-10",
    "notified": true
   },
   {
@@ -835,6 +555,20 @@
     "luma"
    ],
    "first_seen": "2026-12-11",
+   "notified": false
+  },
+  {
+   "name": "The Device Files Thought Leadership Dinner (Invite Only)",
+   "url": "https://luma.com/7f7bs6sf",
+   "kind": "meetup",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-13",
    "notified": false
   },
   {

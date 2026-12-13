@@ -28,11 +28,11 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**280 upcoming events**: 54 hackathons, 150 conferences and 76 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**261 upcoming events**: 54 hackathons, 150 conferences and 57 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 12, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 13, 2026.</sub>
 
-### 🆕 Just announced (28 this week)
+### 🆕 Just announced (25 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
@@ -45,13 +45,12 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [OCP Global Summit 2027](https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit) | Oct 4⁠–⁠7 | San Francisco, CA | Conference |
 | [All Things Open 2027](https://allthingsopen.org/events/all-things-open-2027) | Oct 17⁠–⁠19 | Raleigh, NC | Conference |
 | [AI and Future of Finance at NeurIPS Atlanta](https://luma.com/srcmm37y) | Dec 12⁠–⁠13 | Atlanta, Georgia | Meetup |
-| [Multi-Modal Mixer with Playground AI @ NeurIPS Atlanta](https://luma.com/7w9y1h8b) | Dec 12 | Atlanta, Georgia | Meetup |
+| [Abundant x Base10 x Sundial Mafia Night @ NeurIPS ATL](https://luma.com/y5r84kia) | Dec 13 | Atlanta, Georgia | Meetup |
 
 ### 🏁 Next hackathons
 
 | Event | When | Where |
 |---|---|---|
-| [AI Hackathon: Sales Copilot AI](https://luma.com/SalesCopilotAI) | Dec 12⁠–⁠13 | San Francisco, California |
 | [Vibe Code Animated Maps](https://vibecode-animated-maps.devpost.com/) | Dec 20 | South Plainfield, New Jersey |
 | [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA |
 | [Sentinel Hacks](https://www.sentinelhacks.tech/) | Jan 9 | Sunnyvale, California |
@@ -61,6 +60,7 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [Boilermake XIV](https://boilermake.org/) | Jan 22⁠–⁠24 | West Lafayette, Indiana |
 | [Hoya Hacks 2027](https://hoya-hacks-2027.devpost.com/) | Jan 22⁠–⁠24 | Washington, District of Columbia |
 | [Earth Hacks 2027](https://earthhacks.dev) | Jan 23⁠–⁠24 | San Francisco, California |
+| [GSD Hackathon - Get Shit Done](https://tbd-hackathon.devpost.com/) | Jan 23 | Philadelphia, Pennsylvania |
 <!-- upcoming-events:end -->
 
 ## 📬 Get new events by email

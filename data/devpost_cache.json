@@ -53,6 +53,7 @@
   "us": false
  },
  "https://devnetwork-api-hackathon-2027.devpost.com/": null,
+ "https://dhpmcc.devpost.com/": null,
  "https://dragonhacks-2027.devpost.com/": null,
  "https://eaglehacks2027.devpost.com/": null,
  "https://femmehacks-2027.devpost.com/": null,
@@ -155,7 +156,6 @@
   "state": "Michigan",
   "us": true
  },
- "https://spyhack-mis.devpost.com/": null,
  "https://stevens-quackhacks-27.devpost.com/": null,
  "https://svchackathon2027.devpost.com/": {
   "city": "Mount Vernon",
