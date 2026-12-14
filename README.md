@@ -28,24 +28,24 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**261 upcoming events**: 54 hackathons, 150 conferences and 57 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**262 upcoming events**: 53 hackathons, 157 conferences and 52 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 13, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 14, 2026.</sub>
 
-### 🆕 Just announced (25 this week)
+### 🆕 Just announced (31 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [TAMUhack 2027](https://th27.tamuhack.org/) | Jan 30⁠–⁠31 | College Station, TX | Hackathon |
+| [PLATFORMday NYC 2027 Q1](https://platformday.com/2027-nyc-q1/) | Feb 25 | New York, NY | Conference |
+| [SREday NYC 2027 Q1](https://sreday.com/2027-nyc-q1/) | Feb 26 | New York, NY | Conference |
+| [LLMday NYC 2027 Q1](https://llmday.com/2027-nyc-q1/) | Mar 2 | New York, NY | Conference |
 | [Hello AI San Francisco — Hands-On Working Conference for Operators & Builders](https://luma.com/aic-sf-4-8) | Apr 8⁠–⁠9 | San Francisco, California | Conference |
+| [PLATFORMday San Francisco 2027 Q2](https://platformday.com/2027-san-francisco-q2/) | Apr 15 | San Francisco, CA | Conference |
+| [SREday San Francisco 2027 Q2](https://sreday.com/2027-san-francisco-q2/) | Apr 16 | San Francisco, CA | Conference |
 | [Women in Data Science Puget Sound 2027 Conference](https://widspugetsound.org/) | May 5 | Washington, DC | Conference |
-| [Nucleate Global Summit 2027](https://luma.com/nucleate-summit-2027) | Aug 16⁠–⁠18 | Quincy, Massachusetts | Conference |
-| [DjangoCon US 2027](https://2027.djangocon.us) | Sep 13⁠–⁠17 | Riverside, CA | Conference |
-| [Texas Linux Fest 2027](https://www.texaslinuxfest.org) | Sep 17⁠–⁠18 | Austin, TX | Conference |
-| [OCP Global Summit 2027](https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit) | Oct 4⁠–⁠7 | San Francisco, CA | Conference |
-| [All Things Open 2027](https://allthingsopen.org/events/all-things-open-2027) | Oct 17⁠–⁠19 | Raleigh, NC | Conference |
-| [AI and Future of Finance at NeurIPS Atlanta](https://luma.com/srcmm37y) | Dec 12⁠–⁠13 | Atlanta, Georgia | Meetup |
-| [Abundant x Base10 x Sundial Mafia Night @ NeurIPS ATL](https://luma.com/y5r84kia) | Dec 13 | Atlanta, Georgia | Meetup |
+| [Devopsdays Austin](https://devopsdays.org/events/2027-austin) | May 11⁠–⁠12 | Austin, TX | Conference |
+| [LLMday NYC 2027 Q2](https://llmday.com/2027-nyc-q2/) | Jun 10 | New York, NY | Conference |
 
 ### 🏁 Next hackathons
 

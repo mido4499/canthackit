@@ -24,104 +24,6 @@
    "notified": true
   },
   {
-   "name": "AI and Future of Finance at NeurIPS Atlanta",
-   "url": "https://luma.com/srcmm37y",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-08",
-   "notified": true
-  },
-  {
-   "name": "AI Hackathon: Sales Copilot AI",
-   "url": "https://luma.com/SalesCopilotAI",
-   "kind": "hackathon",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "city": "San Francisco",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "ARC Prize @ NeurIPS 2026",
-   "url": "https://luma.com/48vcqp6k",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "Interp4Discovery Workshop Social",
-   "url": "https://luma.com/ntv8eome",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "NeurIPS Dinner Social: Human-Agent fLow with MIT and Google Researchers",
-   "url": "https://luma.com/v5hh8375",
-   "kind": "meetup",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "Abundant x Base10 x Sundial Mafia Night @ NeurIPS ATL",
-   "url": "https://luma.com/y5r84kia",
-   "kind": "meetup",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-11",
-   "notified": false
-  },
-  {
-   "name": "SGLang Meetup at NeurIPS 2026 \u2014 Atlanta",
-   "url": "https://luma.com/sglang-i6wo",
-   "kind": "meetup",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
    "name": "The Secret Garden | Neurips Atlanta Afterparty",
    "url": "https://luma.com/4pmf454n",
    "kind": "meetup",
@@ -133,7 +35,7 @@
     "luma"
    ],
    "first_seen": "2026-12-12",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Detroit | Hands-On Claude PM Evals Workshop",
@@ -200,7 +102,8 @@
    "city": "Jersey City",
    "state": "",
    "sources": [
-    "dev.events"
+    "dev.events",
+    "developers.events"
    ],
    "first_seen": "2026-10-06",
    "notified": true
@@ -245,7 +148,7 @@
     "luma"
    ],
    "first_seen": "2026-12-12",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Codex Community Meetup - Chicago Pre-holiday Kickoff\ud83c\udf89",
@@ -488,6 +391,20 @@
    "notified": true
   },
   {
+   "name": "CREATANT VIP Exclusive",
+   "url": "https://luma.com/mnvzc5tr",
+   "kind": "meetup",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-14",
+   "notified": true
+  },
+  {
    "name": "AI Show & Tell (w/ The AI Collective)",
    "url": "https://luma.com/aic-cl-1-7",
    "kind": "meetup",
@@ -541,7 +458,7 @@
     "luma"
    ],
    "first_seen": "2026-12-12",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Sigma Connectivity Mixer 2027",
@@ -555,7 +472,7 @@
     "luma"
    ],
    "first_seen": "2026-12-11",
-   "notified": false
+   "notified": true
   },
   {
    "name": "The Device Files Thought Leadership Dinner (Invite Only)",
@@ -569,7 +486,7 @@
     "luma"
    ],
    "first_seen": "2026-12-13",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Where Health Meets Hardware: A Networking Happy Hour",
@@ -976,7 +893,7 @@
     "luma"
    ],
    "first_seen": "2026-12-12",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Hoya Hacks 2027",
@@ -1650,6 +1567,20 @@
    "notified": true
   },
   {
+   "name": "PLATFORMday NYC 2027 Q1",
+   "url": "https://platformday.com/2027-nyc-q1/",
+   "kind": "conference",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "city": "New York, NY",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-14",
+   "notified": true
+  },
+  {
    "name": "BAcon 2027",
    "url": "https://dev.events/conferences/b-acon-2027-5wrz1qoy",
    "kind": "conference",
@@ -1703,6 +1634,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-16",
+   "notified": true
+  },
+  {
+   "name": "SREday NYC 2027 Q1",
+   "url": "https://sreday.com/2027-nyc-q1/",
+   "kind": "conference",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "city": "New York, NY",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-14",
    "notified": true
   },
   {
@@ -1815,6 +1760,20 @@
     "dev.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "LLMday NYC 2027 Q1",
+   "url": "https://llmday.com/2027-nyc-q1/",
+   "kind": "conference",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "city": "New York, NY",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-14",
    "notified": true
   },
   {
@@ -2494,6 +2453,20 @@
    "notified": true
   },
   {
+   "name": "PLATFORMday San Francisco 2027 Q2",
+   "url": "https://platformday.com/2027-san-francisco-q2/",
+   "kind": "conference",
+   "start": "2027-04-15",
+   "end": "2027-04-15",
+   "city": "San Francisco, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-14",
+   "notified": true
+  },
+  {
    "name": "LA Hacks 27",
    "url": "https://lahacks.com",
    "kind": "hackathon",
@@ -2519,6 +2492,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-12",
+   "notified": true
+  },
+  {
+   "name": "SREday San Francisco 2027 Q2",
+   "url": "https://sreday.com/2027-san-francisco-q2/",
+   "kind": "conference",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "city": "San Francisco, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-14",
    "notified": true
   },
   {
@@ -3021,6 +3008,20 @@
    "notified": true
   },
   {
+   "name": "Devopsdays Austin",
+   "url": "https://devopsdays.org/events/2027-austin",
+   "kind": "conference",
+   "start": "2027-05-11",
+   "end": "2027-05-12",
+   "city": "Austin, TX",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-14",
+   "notified": true
+  },
+  {
    "name": "Percona Live Bay Area 2027",
    "url": "http://perconalive.com/",
    "kind": "conference",
@@ -3233,6 +3234,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "LLMday NYC 2027 Q2",
+   "url": "https://llmday.com/2027-nyc-q2/",
+   "kind": "conference",
+   "start": "2027-06-10",
+   "end": "2027-06-10",
+   "city": "New York, NY",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-14",
    "notified": true
   },
   {
