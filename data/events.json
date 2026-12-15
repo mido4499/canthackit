@@ -24,20 +24,6 @@
    "notified": true
   },
   {
-   "name": "The Secret Garden | Neurips Atlanta Afterparty",
-   "url": "https://luma.com/4pmf454n",
-   "kind": "meetup",
-   "start": "2026-12-13",
-   "end": "2026-12-14",
-   "city": "Atlanta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-12",
-   "notified": true
-  },
-  {
    "name": "Detroit | Hands-On Claude PM Evals Workshop",
    "url": "https://luma.com/claude-929u",
    "kind": "meetup",
@@ -304,6 +290,20 @@
    ],
    "first_seen": "2026-11-17",
    "notified": true
+  },
+  {
+   "name": "n8n Workshop New Jersey \u00b7 AI Automation Workshop",
+   "url": "https://luma.com/n8n-6x2q",
+   "kind": "meetup",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "city": "Carteret",
+   "state": "New Jersey",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-15",
+   "notified": false
   },
   {
    "name": "Codex Community Meetup: Charlotte, NC",
@@ -697,6 +697,20 @@
    ],
    "first_seen": "2026-10-06",
    "notified": true
+  },
+  {
+   "name": "\ud83c\udfb0 New Friendship Tech \u2022 VIP Closing Party!",
+   "url": "https://luma.com/jqdxzevd",
+   "kind": "meetup",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-15",
+   "notified": false
   },
   {
    "name": "Workplace Ninjas 2027 US",
@@ -2425,6 +2439,20 @@
    "notified": true
   },
   {
+   "name": "Twilio SIGNAL 2027",
+   "url": "https://signal.twilio.com/signal27/cfp",
+   "kind": "conference",
+   "start": "2027-04-13",
+   "end": "2027-04-14",
+   "city": "San Francisco, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-15",
+   "notified": false
+  },
+  {
    "name": "Chief Product Officer Summit | Silicon Valley",
    "url": "https://dev.events/conferences/chief-product-officer-summit-silicon-valley-aw5bixxk",
    "kind": "conference",
@@ -3264,6 +3292,20 @@
    ],
    "first_seen": "2026-10-06",
    "notified": true
+  },
+  {
+   "name": "ETHConf",
+   "url": "https://ethconf.com/r/DEVEVENTSAGENDA",
+   "kind": "conference",
+   "start": "2027-06-14",
+   "end": "2027-06-15",
+   "city": "New York, NY",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-15",
+   "notified": false
   },
   {
    "name": "ILA Women and Leadership Conference 2027",

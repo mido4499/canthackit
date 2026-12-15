@@ -28,11 +28,11 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**262 upcoming events**: 53 hackathons, 157 conferences and 52 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**265 upcoming events**: 53 hackathons, 159 conferences and 53 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 14, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 15, 2026.</sub>
 
-### 🆕 Just announced (31 this week)
+### 🆕 Just announced (28 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
@@ -41,11 +41,11 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [SREday NYC 2027 Q1](https://sreday.com/2027-nyc-q1/) | Feb 26 | New York, NY | Conference |
 | [LLMday NYC 2027 Q1](https://llmday.com/2027-nyc-q1/) | Mar 2 | New York, NY | Conference |
 | [Hello AI San Francisco — Hands-On Working Conference for Operators & Builders](https://luma.com/aic-sf-4-8) | Apr 8⁠–⁠9 | San Francisco, California | Conference |
+| [Twilio SIGNAL 2027](https://signal.twilio.com/signal27/cfp) | Apr 13⁠–⁠14 | San Francisco, CA | Conference |
 | [PLATFORMday San Francisco 2027 Q2](https://platformday.com/2027-san-francisco-q2/) | Apr 15 | San Francisco, CA | Conference |
 | [SREday San Francisco 2027 Q2](https://sreday.com/2027-san-francisco-q2/) | Apr 16 | San Francisco, CA | Conference |
 | [Women in Data Science Puget Sound 2027 Conference](https://widspugetsound.org/) | May 5 | Washington, DC | Conference |
 | [Devopsdays Austin](https://devopsdays.org/events/2027-austin) | May 11⁠–⁠12 | Austin, TX | Conference |
-| [LLMday NYC 2027 Q2](https://llmday.com/2027-nyc-q2/) | Jun 10 | New York, NY | Conference |
 
 ### 🏁 Next hackathons
 

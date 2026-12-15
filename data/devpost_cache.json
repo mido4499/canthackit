@@ -1,7 +1,6 @@
 {
  "https://adahacks-2027.devpost.com/": null,
  "https://agora-edtech-sprint-hcm.devpost.com/": null,
- "https://ai-agentathon.devpost.com/": null,
  "https://atmhackathon.devpost.com/": null,
  "https://bearhacks2027.devpost.com/": {
   "city": "Mississauga",
@@ -18,6 +17,7 @@
   "state": "California",
   "us": true
  },
+ "https://build-for-illinois-2027.devpost.com/": null,
  "https://build305.devpost.com/": null,
  "https://business-battkefuekd.devpost.com/": {
   "city": "Yorba Linda",
@@ -149,6 +149,7 @@
   "state": "Michigan",
   "us": true
  },
+ "https://ss-hacker-team-2-0.devpost.com/": null,
  "https://stevens-quackhacks-27.devpost.com/": null,
  "https://svchackathon2027.devpost.com/": {
   "city": "Mount Vernon",
