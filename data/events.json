@@ -756,6 +756,20 @@
    "notified": true
   },
   {
+   "name": "Cruzhacks",
+   "url": "https://cruzhacks.com",
+   "kind": "hackathon",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "city": "Santa Cruz",
+   "state": "California",
+   "sources": [
+    "mlh"
+   ],
+   "first_seen": "2026-12-16",
+   "notified": false
+  },
+  {
    "name": "DataHacks",
    "url": "https://datahacks.ds3ucsd.com",
    "kind": "hackathon",
@@ -1091,6 +1105,20 @@
    ],
    "first_seen": "2026-10-06",
    "notified": true
+  },
+  {
+   "name": "RoseHack",
+   "url": "https://rosehackucr.com/",
+   "kind": "hackathon",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "city": "Riverside",
+   "state": "California",
+   "sources": [
+    "mlh"
+   ],
+   "first_seen": "2026-12-16",
+   "notified": false
   },
   {
    "name": "TAMUhack 2027",

@@ -28,14 +28,16 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**263 upcoming events**: 53 hackathons, 158 conferences and 52 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**265 upcoming events**: 55 hackathons, 158 conferences and 52 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
 <sub>Updated automatically every day. Last update: December 16, 2026.</sub>
 
-### 🆕 Just announced (30 this week)
+### 🆕 Just announced (32 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
+| [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California | Hackathon |
+| [RoseHack](https://rosehackucr.com/) | Jan 30⁠–⁠31 | Riverside, California | Hackathon |
 | [TAMUhack 2027](https://th27.tamuhack.org/) | Jan 30⁠–⁠31 | College Station, TX | Hackathon |
 | [PLATFORMday NYC 2027 Q1](https://platformday.com/2027-nyc-q1/) | Feb 25 | New York, NY | Conference |
 | [SREday NYC 2027 Q1](https://sreday.com/2027-nyc-q1/) | Feb 26 | New York, NY | Conference |
@@ -44,8 +46,6 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [Twilio SIGNAL 2027](https://signal.twilio.com/signal27/cfp) | Apr 13⁠–⁠14 | San Francisco, CA | Conference |
 | [PLATFORMday San Francisco 2027 Q2](https://platformday.com/2027-san-francisco-q2/) | Apr 15 | San Francisco, CA | Conference |
 | [SREday San Francisco 2027 Q2](https://sreday.com/2027-san-francisco-q2/) | Apr 16 | San Francisco, CA | Conference |
-| [Women in Data Science Puget Sound 2027 Conference](https://widspugetsound.org/) | May 5 | Washington, DC | Conference |
-| [Devopsdays Austin](https://devopsdays.org/events/2027-austin) | May 11⁠–⁠12 | Austin, TX | Conference |
 
 ### 🏁 Next hackathons
 
@@ -54,13 +54,13 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [Vibe Code Animated Maps](https://vibecode-animated-maps.devpost.com/) | Dec 20 | South Plainfield, New Jersey |
 | [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA |
 | [Sentinel Hacks](https://www.sentinelhacks.tech/) | Jan 9 | Sunnyvale, California |
+| [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California |
 | [DataHacks](https://datahacks.ds3ucsd.com) | Jan 16⁠–⁠17 | La Jolla, California |
 | [HackBI X](https://hackbi.org/) | Jan 16⁠–⁠17 | Alexandria, Virginia |
 | [QWER Hacks](https://www.qwerhacks.com/) | Jan 16⁠–⁠17 | Los Angeles, CA |
 | [Boilermake XIV](https://boilermake.org/) | Jan 22⁠–⁠24 | West Lafayette, Indiana |
 | [Hoya Hacks 2027](https://hoya-hacks-2027.devpost.com/) | Jan 22⁠–⁠24 | Washington, District of Columbia |
 | [Earth Hacks 2027](https://earthhacks.dev) | Jan 23⁠–⁠24 | San Francisco, California |
-| [GSD Hackathon - Get Shit Done](https://tbd-hackathon.devpost.com/) | Jan 23 | Philadelphia, Pennsylvania |
 <!-- upcoming-events:end -->
 
 ## 📬 Get new events by email
