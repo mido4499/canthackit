@@ -10,20 +10,6 @@
  ],
  "events": [
   {
-   "name": "Agentic AI Foundation ( AAIF ) December Talks",
-   "url": "https://luma.com/aaif-seattle",
-   "kind": "conference",
-   "start": "2026-12-01",
-   "end": "2026-12-15",
-   "city": "Washington, DC",
-   "state": "",
-   "sources": [
-    "developers.events"
-   ],
-   "first_seen": "2026-10-31",
-   "notified": true
-  },
-  {
    "name": "Detroit | Hands-On Claude PM Evals Workshop",
    "url": "https://luma.com/claude-929u",
    "kind": "meetup",
@@ -35,20 +21,6 @@
     "luma"
    ],
    "first_seen": "2026-12-04",
-   "notified": true
-  },
-  {
-   "name": "Grounds for Discussion",
-   "url": "https://luma.com/aic-at-12-15",
-   "kind": "meetup",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "city": "Athens",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-03",
    "notified": true
   },
   {
@@ -66,20 +38,6 @@
    "notified": true
   },
   {
-   "name": "OpenClaw Seattle - Monthly",
-   "url": "https://luma.com/20zi6j2i",
-   "kind": "meetup",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "city": "Seattle",
-   "state": "Washington",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-10-08",
-   "notified": true
-  },
-  {
    "name": "QCon AI New York 2026",
    "url": "https://dev.events/conferences/q-con-ai-new-york-2026-wjtc-fei",
    "kind": "conference",
@@ -92,20 +50,6 @@
     "developers.events"
    ],
    "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
-   "name": "San Diego | Claude x Bits in Bio Meetup",
-   "url": "https://luma.com/claude-cima",
-   "kind": "meetup",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "city": "San Diego",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-17",
    "notified": true
   },
   {
@@ -376,6 +320,20 @@
    "notified": true
   },
   {
+   "name": "Miami | Claude & Coffee with We Create and Dreamaker",
+   "url": "https://luma.com/claude-il7j",
+   "kind": "meetup",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "city": "Miami",
+   "state": "Florida",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-16",
+   "notified": false
+  },
+  {
    "name": "CES 2027",
    "url": "https://dev.events/conferences/ces-2027-mc0vtou1",
    "kind": "conference",
@@ -557,6 +515,20 @@
    ],
    "first_seen": "2026-11-11",
    "notified": true
+  },
+  {
+   "name": "German CES Kickoff Evening",
+   "url": "https://luma.com/jutlx2py",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-16",
+   "notified": false
   },
   {
    "name": "OrionStar Freedom Night @CES",

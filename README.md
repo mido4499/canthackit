@@ -28,11 +28,11 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**265 upcoming events**: 53 hackathons, 159 conferences and 53 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**263 upcoming events**: 53 hackathons, 158 conferences and 52 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 15, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 16, 2026.</sub>
 
-### 🆕 Just announced (28 this week)
+### 🆕 Just announced (30 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
