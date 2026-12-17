@@ -10,49 +10,6 @@
  ],
  "events": [
   {
-   "name": "Detroit | Hands-On Claude PM Evals Workshop",
-   "url": "https://luma.com/claude-929u",
-   "kind": "meetup",
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "city": "Auburn Hills",
-   "state": "Michigan",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-04",
-   "notified": true
-  },
-  {
-   "name": "n8n Meetup New York City",
-   "url": "https://luma.com/n8n-cvyv",
-   "kind": "meetup",
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "city": "New York",
-   "state": "New York",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-02",
-   "notified": true
-  },
-  {
-   "name": "QCon AI New York 2026",
-   "url": "https://dev.events/conferences/q-con-ai-new-york-2026-wjtc-fei",
-   "kind": "conference",
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "city": "Jersey City",
-   "state": "",
-   "sources": [
-    "dev.events",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "Agent Demo Night (w/ The AI Collective)",
    "url": "https://luma.com/aic-at-12-16",
    "kind": "meetup",
@@ -247,7 +204,7 @@
     "luma"
    ],
    "first_seen": "2026-12-15",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Codex Community Meetup: Charlotte, NC",
@@ -331,7 +288,7 @@
     "luma"
    ],
    "first_seen": "2026-12-16",
-   "notified": false
+   "notified": true
   },
   {
    "name": "CES 2027",
@@ -388,6 +345,20 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
+   "notified": true
+  },
+  {
+   "name": "Dinner & Drinks at The Tavern with Higgsfield",
+   "url": "https://luma.com/a51ya9fn",
+   "kind": "meetup",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-17",
    "notified": true
   },
   {
@@ -489,6 +460,20 @@
    "notified": true
   },
   {
+   "name": "CES 2027 K-STARTUP Demo Day & 1:1 Investor Meetings",
+   "url": "https://luma.com/pf8ijr9t",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-17",
+   "notified": true
+  },
+  {
    "name": "CES 2027 \u8131\u53e3\u79c0\u66a8\u534e\u4eba\u521b\u4e1a\u8005\u793e\u4ea4\u4e4b\u591c CES Roast Night & Founder Mixer",
    "url": "https://luma.com/jt8cipg3",
    "kind": "meetup",
@@ -500,6 +485,34 @@
     "luma"
    ],
    "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "CES 2027: Formally Verified and Physical AI Demos & Cocktails at Kodamai CES Suite",
+   "url": "https://luma.com/utxoco49",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-17",
+   "notified": true
+  },
+  {
+   "name": "CES Robotics Happy Hour: Hosted by Intelligence Factory \ud83e\udd16",
+   "url": "https://luma.com/mkk523vl",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-17",
    "notified": true
   },
   {
@@ -528,7 +541,7 @@
     "luma"
    ],
    "first_seen": "2026-12-16",
-   "notified": false
+   "notified": true
   },
   {
    "name": "OrionStar Freedom Night @CES",
@@ -682,7 +695,7 @@
     "luma"
    ],
    "first_seen": "2026-12-15",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Workplace Ninjas 2027 US",
@@ -767,7 +780,7 @@
     "mlh"
    ],
    "first_seen": "2026-12-16",
-   "notified": false
+   "notified": true
   },
   {
    "name": "DataHacks",
@@ -1118,7 +1131,7 @@
     "mlh"
    ],
    "first_seen": "2026-12-16",
-   "notified": false
+   "notified": true
   },
   {
    "name": "TAMUhack 2027",
@@ -1435,6 +1448,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "KCD Florida",
+   "url": "https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/",
+   "kind": "conference",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "city": "Miami, FL",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
    "notified": true
   },
   {
@@ -2419,7 +2446,8 @@
    "city": "Washington",
    "state": "",
    "sources": [
-    "dev.events"
+    "dev.events",
+    "developers.events"
    ],
    "first_seen": "2026-10-06",
    "notified": true
@@ -2450,7 +2478,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-15",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Chief Product Officer Summit | Silicon Valley",
@@ -2464,6 +2492,20 @@
     "dev.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "2027 Applied Machine Learning Conference",
+   "url": "https://appliedml.us",
+   "kind": "conference",
+   "start": "2027-04-15",
+   "end": "2027-04-17",
+   "city": "Charlottesville, VA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
    "notified": true
   },
   {
@@ -3106,6 +3148,34 @@
    "notified": true
   },
   {
+   "name": "Ekoparty Security Conference 2027",
+   "url": "https://www.ekoparty.org/miami",
+   "kind": "conference",
+   "start": "2027-05-14",
+   "end": "2027-05-15",
+   "city": "Fort Lauderdale, FL",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
+   "notified": true
+  },
+  {
+   "name": "BSidesDayton 2027",
+   "url": "https://bsidesdayton.com/",
+   "kind": "conference",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "city": "Dayton, OH",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
+   "notified": true
+  },
+  {
    "name": "Replay 2027",
    "url": "https://replay.temporal.io",
    "kind": "conference",
@@ -3265,6 +3335,20 @@
    "notified": true
   },
   {
+   "name": "CascadiaJS",
+   "url": "https://cascadiajs.com",
+   "kind": "conference",
+   "start": "2027-06-07",
+   "end": "2027-06-08",
+   "city": "Seattle, WA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
+   "notified": true
+  },
+  {
    "name": "LLMday NYC 2027 Q2",
    "url": "https://llmday.com/2027-nyc-q2/",
    "kind": "conference",
@@ -3305,7 +3389,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-15",
-   "notified": false
+   "notified": true
   },
   {
    "name": "ILA Women and Leadership Conference 2027",
@@ -3392,6 +3476,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-16",
+   "notified": true
+  },
+  {
+   "name": "PlatformCon Live Day New York 2027",
+   "url": "https://platformcon.com/new-york",
+   "kind": "conference",
+   "start": "2027-06-24",
+   "end": "2027-06-24",
+   "city": "New York, NY",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
    "notified": true
   },
   {
@@ -3490,6 +3588,20 @@
     "dev.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "Association for Software Testing - CAST 2027",
+   "url": "https://sessionize.com/cast-2027/",
+   "kind": "conference",
+   "start": "2027-08-03",
+   "end": "2027-08-05",
+   "city": "Grand Rapids, MI",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
    "notified": true
   },
   {
@@ -3660,6 +3772,20 @@
     "dev.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "WeAreDevelopers World Congress 2027",
+   "url": "https://wearedevelopers.us",
+   "kind": "conference",
+   "start": "2027-09-28",
+   "end": "2027-09-30",
+   "city": "San Jose, CA",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-17",
    "notified": true
   },
   {

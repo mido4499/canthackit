@@ -28,22 +28,22 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**265 upcoming events**: 55 hackathons, 158 conferences and 52 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**274 upcoming events**: 55 hackathons, 165 conferences and 54 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 16, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 17, 2026.</sub>
 
-### 🆕 Just announced (32 this week)
+### 🆕 Just announced (33 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California | Hackathon |
 | [RoseHack](https://rosehackucr.com/) | Jan 30⁠–⁠31 | Riverside, California | Hackathon |
-| [TAMUhack 2027](https://th27.tamuhack.org/) | Jan 30⁠–⁠31 | College Station, TX | Hackathon |
+| [KCD Florida](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/) | Feb 19 | Miami, FL | Conference |
 | [PLATFORMday NYC 2027 Q1](https://platformday.com/2027-nyc-q1/) | Feb 25 | New York, NY | Conference |
 | [SREday NYC 2027 Q1](https://sreday.com/2027-nyc-q1/) | Feb 26 | New York, NY | Conference |
 | [LLMday NYC 2027 Q1](https://llmday.com/2027-nyc-q1/) | Mar 2 | New York, NY | Conference |
-| [Hello AI San Francisco — Hands-On Working Conference for Operators & Builders](https://luma.com/aic-sf-4-8) | Apr 8⁠–⁠9 | San Francisco, California | Conference |
 | [Twilio SIGNAL 2027](https://signal.twilio.com/signal27/cfp) | Apr 13⁠–⁠14 | San Francisco, CA | Conference |
+| [2027 Applied Machine Learning Conference](https://appliedml.us) | Apr 15⁠–⁠17 | Charlottesville, VA | Conference |
 | [PLATFORMday San Francisco 2027 Q2](https://platformday.com/2027-san-francisco-q2/) | Apr 15 | San Francisco, CA | Conference |
 | [SREday San Francisco 2027 Q2](https://sreday.com/2027-san-francisco-q2/) | Apr 16 | San Francisco, CA | Conference |
 
