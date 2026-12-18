@@ -10,76 +10,6 @@
  ],
  "events": [
   {
-   "name": "Agent Demo Night (w/ The AI Collective)",
-   "url": "https://luma.com/aic-at-12-16",
-   "kind": "meetup",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "city": "Alpharetta",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-08",
-   "notified": true
-  },
-  {
-   "name": "Building with AI - Show & Tell December 16 (w/ The AI Collective)",
-   "url": "https://luma.com/aic-st-12-16",
-   "kind": "meetup",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "city": "Stamford",
-   "state": "Connecticut",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-12",
-   "notified": true
-  },
-  {
-   "name": "Codex Community Meetup - Chicago Pre-holiday Kickoff\ud83c\udf89",
-   "url": "https://luma.com/diqyaqn1",
-   "kind": "meetup",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "city": "Chicago",
-   "state": "Illinois",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-08",
-   "notified": true
-  },
-  {
-   "name": "Demo Night (w/ The AI Collective)",
-   "url": "https://luma.com/aic-ha-12-24",
-   "kind": "meetup",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "city": "Hartford",
-   "state": "Connecticut",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-11",
-   "notified": true
-  },
-  {
-   "name": "n8n Women+ in Automation | Miami",
-   "url": "https://luma.com/n8n-sxm3",
-   "kind": "meetup",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "city": "Miami",
-   "state": "Florida",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-25",
-   "notified": true
-  },
-  {
    "name": "Atlanta AI Community Holiday Party",
    "url": "https://luma.com/aic-at-12-17",
    "kind": "meetup",
@@ -91,20 +21,6 @@
     "luma"
    ],
    "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "Boulder | Claude Meetup",
-   "url": "https://luma.com/claude-rw7u",
-   "kind": "meetup",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "city": "Boulder",
-   "state": "Colorado",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-17",
    "notified": true
   },
   {
@@ -656,6 +572,20 @@
    "notified": true
   },
   {
+   "name": "Escape the Cloud: AI, Health, and Cybersecurity | CES Breakfast",
+   "url": "https://luma.com/iipq4z3d",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-18",
+   "notified": false
+  },
+  {
    "name": "SB Hacks XIII",
    "url": "https://sbhacks.com/",
    "kind": "hackathon",
@@ -710,6 +640,20 @@
    ],
    "first_seen": "2026-10-06",
    "notified": true
+  },
+  {
+   "name": "Automation on Tap \u00b7 n8n + Lovable Hackathon Austin",
+   "url": "https://luma.com/n8n-fv78",
+   "kind": "hackathon",
+   "start": "2027-01-12",
+   "end": "2027-01-13",
+   "city": "Austin",
+   "state": "Texas",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-18",
+   "notified": false
   },
   {
    "name": "CodeMash Great Lakes 2027",
@@ -867,6 +811,20 @@
    "notified": true
   },
   {
+   "name": "Nucleate Ohio/Michigan Activator 2027 - Team Launch",
+   "url": "https://luma.com/k4ztn4r9",
+   "kind": "meetup",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "city": "Columbus",
+   "state": "Ohio",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-18",
+   "notified": false
+  },
+  {
    "name": "AI Collective x Gauntlet AI | Inside the Gauntlet (w/ The AI Collective)",
    "url": "https://luma.com/aic-gauntlet-nov10",
    "kind": "meetup",
@@ -1006,6 +964,20 @@
    ],
    "first_seen": "2026-10-06",
    "notified": true
+  },
+  {
+   "name": "New York | Claude Conversation",
+   "url": "https://luma.com/claude-ro4l",
+   "kind": "meetup",
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-18",
+   "notified": false
   },
   {
    "name": "Product-Led Summit | Washington, D.C.",

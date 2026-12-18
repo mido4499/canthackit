@@ -28,14 +28,15 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**274 upcoming events**: 55 hackathons, 165 conferences and 54 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**272 upcoming events**: 56 hackathons, 165 conferences and 51 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 17, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 18, 2026.</sub>
 
-### 🆕 Just announced (33 this week)
+### 🆕 Just announced (35 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
+| [Automation on Tap · n8n + Lovable Hackathon Austin](https://luma.com/n8n-fv78) | Jan 12⁠–⁠13 | Austin, Texas | Hackathon |
 | [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California | Hackathon |
 | [RoseHack](https://rosehackucr.com/) | Jan 30⁠–⁠31 | Riverside, California | Hackathon |
 | [KCD Florida](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/) | Feb 19 | Miami, FL | Conference |
@@ -45,7 +46,6 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [Twilio SIGNAL 2027](https://signal.twilio.com/signal27/cfp) | Apr 13⁠–⁠14 | San Francisco, CA | Conference |
 | [2027 Applied Machine Learning Conference](https://appliedml.us) | Apr 15⁠–⁠17 | Charlottesville, VA | Conference |
 | [PLATFORMday San Francisco 2027 Q2](https://platformday.com/2027-san-francisco-q2/) | Apr 15 | San Francisco, CA | Conference |
-| [SREday San Francisco 2027 Q2](https://sreday.com/2027-san-francisco-q2/) | Apr 16 | San Francisco, CA | Conference |
 
 ### 🏁 Next hackathons
 
@@ -54,13 +54,13 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [Vibe Code Animated Maps](https://vibecode-animated-maps.devpost.com/) | Dec 20 | South Plainfield, New Jersey |
 | [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA |
 | [Sentinel Hacks](https://www.sentinelhacks.tech/) | Jan 9 | Sunnyvale, California |
+| [Automation on Tap · n8n + Lovable Hackathon Austin](https://luma.com/n8n-fv78) | Jan 12⁠–⁠13 | Austin, Texas |
 | [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California |
 | [DataHacks](https://datahacks.ds3ucsd.com) | Jan 16⁠–⁠17 | La Jolla, California |
 | [HackBI X](https://hackbi.org/) | Jan 16⁠–⁠17 | Alexandria, Virginia |
 | [QWER Hacks](https://www.qwerhacks.com/) | Jan 16⁠–⁠17 | Los Angeles, CA |
 | [Boilermake XIV](https://boilermake.org/) | Jan 22⁠–⁠24 | West Lafayette, Indiana |
 | [Hoya Hacks 2027](https://hoya-hacks-2027.devpost.com/) | Jan 22⁠–⁠24 | Washington, District of Columbia |
-| [Earth Hacks 2027](https://earthhacks.dev) | Jan 23⁠–⁠24 | San Francisco, California |
 <!-- upcoming-events:end -->
 
 ## 📬 Get new events by email
