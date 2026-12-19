@@ -10,63 +10,6 @@
  ],
  "events": [
   {
-   "name": "Atlanta AI Community Holiday Party",
-   "url": "https://luma.com/aic-at-12-17",
-   "kind": "meetup",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "city": "Sandy Springs",
-   "state": "Georgia",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-05",
-   "notified": true
-  },
-  {
-   "name": "Lenny\u2019s Newsletter Meetup in New York (with free drinks courtesy of PostHog)",
-   "url": "https://luma.com/vynqpjvm",
-   "kind": "meetup",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "city": "New York",
-   "state": "New York",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-03",
-   "notified": true
-  },
-  {
-   "name": "n8n Holiday Workflow Showdown Stamford",
-   "url": "https://luma.com/n8n-stmfd-261217",
-   "kind": "meetup",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "city": "Stamford",
-   "state": "Connecticut",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-13",
-   "notified": true
-  },
-  {
-   "name": "BSides RDU 2026",
-   "url": "https://bsidesrdu.org",
-   "kind": "conference",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "city": "Raleigh, NC",
-   "state": "",
-   "sources": [
-    "dev.events",
-    "developers.events"
-   ],
-   "first_seen": "2026-10-06",
-   "notified": true
-  },
-  {
    "name": "Agent Security (w/ The AI Collective)",
    "url": "https://luma.com/aic-ch-12-19",
    "kind": "meetup",
