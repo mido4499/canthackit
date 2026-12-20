@@ -10,62 +10,6 @@
  ],
  "events": [
   {
-   "name": "Agent Security (w/ The AI Collective)",
-   "url": "https://luma.com/aic-ch-12-19",
-   "kind": "meetup",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "city": "Chattanooga",
-   "state": "Tennessee",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-10",
-   "notified": true
-  },
-  {
-   "name": "Glendale | Claude Workshop",
-   "url": "https://luma.com/claude-v44z",
-   "kind": "meetup",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "city": "Glendale",
-   "state": "California",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "Miami | Claude Build Day For Kids",
-   "url": "https://luma.com/claude-v667",
-   "kind": "meetup",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "city": "Miami",
-   "state": "Florida",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-17",
-   "notified": true
-  },
-  {
-   "name": "n8n Workshop New Jersey \u00b7 AI Automation Workshop",
-   "url": "https://luma.com/n8n-6x2q",
-   "kind": "meetup",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "city": "Carteret",
-   "state": "New Jersey",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-15",
-   "notified": true
-  },
-  {
    "name": "Codex Community Meetup: Charlotte, NC",
    "url": "https://luma.com/6docduad",
    "kind": "meetup",
@@ -963,6 +907,20 @@
    ],
    "first_seen": "2026-10-06",
    "notified": true
+  },
+  {
+   "name": "Nucleate Dallas: Activator 2027 Team Launch Event",
+   "url": "https://luma.com/4l9x04jv",
+   "kind": "meetup",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "city": "Dallas",
+   "state": "Texas",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-20",
+   "notified": false
   },
   {
    "name": "Beacon Hacks",
