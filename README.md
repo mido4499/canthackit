@@ -28,35 +28,35 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**265 upcoming events**: 56 hackathons, 164 conferences and 45 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**270 upcoming events**: 56 hackathons, 164 conferences and 50 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 20, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 21, 2026.</sub>
 
-### 🆕 Just announced (32 this week)
+### 🆕 Just announced (31 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [Automation on Tap · n8n + Lovable Hackathon Austin](https://luma.com/n8n-fv78) | Jan 12⁠–⁠13 | Austin, Texas | Hackathon |
 | [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California | Hackathon |
+| [DragonHacks](https://dragonhacks.xyz) | Jan 16⁠–⁠17 | Philadelphia, Pennsylvania | Hackathon |
 | [RoseHack](https://rosehackucr.com/) | Jan 30⁠–⁠31 | Riverside, California | Hackathon |
 | [KCD Florida](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/) | Feb 19 | Miami, FL | Conference |
-| [PLATFORMday NYC 2027 Q1](https://platformday.com/2027-nyc-q1/) | Feb 25 | New York, NY | Conference |
-| [SREday NYC 2027 Q1](https://sreday.com/2027-nyc-q1/) | Feb 26 | New York, NY | Conference |
-| [LLMday NYC 2027 Q1](https://llmday.com/2027-nyc-q1/) | Mar 2 | New York, NY | Conference |
 | [Twilio SIGNAL 2027](https://signal.twilio.com/signal27/cfp) | Apr 13⁠–⁠14 | San Francisco, CA | Conference |
 | [2027 Applied Machine Learning Conference](https://appliedml.us) | Apr 15⁠–⁠17 | Charlottesville, VA | Conference |
-| [PLATFORMday San Francisco 2027 Q2](https://platformday.com/2027-san-francisco-q2/) | Apr 15 | San Francisco, CA | Conference |
+| [Ekoparty Security Conference 2027](https://www.ekoparty.org/miami) | May 14⁠–⁠15 | Fort Lauderdale, FL | Conference |
+| [BSidesDayton 2027](https://bsidesdayton.com/) | May 15 | Dayton, OH | Conference |
+| [CascadiaJS](https://cascadiajs.com) | Jun 7⁠–⁠8 | Seattle, WA | Conference |
 
 ### 🏁 Next hackathons
 
 | Event | When | Where |
 |---|---|---|
-| [Vibe Code Animated Maps](https://vibecode-animated-maps.devpost.com/) | Dec 20 | South Plainfield, New Jersey |
 | [SB Hacks XIII](https://sbhacks.com/) | Jan 9⁠–⁠10 | Isla Vista, CA |
 | [Sentinel Hacks](https://www.sentinelhacks.tech/) | Jan 9 | Sunnyvale, California |
 | [Automation on Tap · n8n + Lovable Hackathon Austin](https://luma.com/n8n-fv78) | Jan 12⁠–⁠13 | Austin, Texas |
 | [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California |
 | [DataHacks](https://datahacks.ds3ucsd.com) | Jan 16⁠–⁠17 | La Jolla, California |
+| [DragonHacks](https://dragonhacks.xyz) | Jan 16⁠–⁠17 | Philadelphia, Pennsylvania |
 | [HackBI X](https://hackbi.org/) | Jan 16⁠–⁠17 | Alexandria, Virginia |
 | [QWER Hacks](https://www.qwerhacks.com/) | Jan 16⁠–⁠17 | Los Angeles, CA |
 | [Boilermake XIV](https://boilermake.org/) | Jan 22⁠–⁠24 | West Lafayette, Indiana |

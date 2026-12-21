@@ -10,20 +10,6 @@
  ],
  "events": [
   {
-   "name": "Codex Community Meetup: Charlotte, NC",
-   "url": "https://luma.com/6docduad",
-   "kind": "meetup",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "city": "Charlotte",
-   "state": "North Carolina",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-03",
-   "notified": true
-  },
-  {
    "name": "Los Angeles | Claude for Social Media",
    "url": "https://luma.com/claude-g9qa",
    "kind": "meetup",
@@ -35,20 +21,6 @@
     "luma"
    ],
    "first_seen": "2026-12-03",
-   "notified": true
-  },
-  {
-   "name": "Vibe Code Animated Maps",
-   "url": "https://vibecode-animated-maps.devpost.com/",
-   "kind": "hackathon",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "city": "South Plainfield",
-   "state": "New Jersey",
-   "sources": [
-    "devpost"
-   ],
-   "first_seen": "2026-10-06",
    "notified": true
   },
   {
@@ -347,6 +319,20 @@
    "notified": true
   },
   {
+   "name": "Netherlands Networking Drinks @ The Front Yard",
+   "url": "https://luma.com/ggmuoutz",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-21",
+   "notified": true
+  },
+  {
    "name": "OrionStar Freedom Night @CES",
    "url": "https://luma.com/jzkpiuak",
    "kind": "meetup",
@@ -403,6 +389,20 @@
    "notified": true
   },
   {
+   "name": "The Robotics Builders Table | CES 2027",
+   "url": "https://luma.com/ov9tb75u",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-21",
+   "notified": true
+  },
+  {
    "name": "Waving Entertainment Tech Summit at UNLV Immersive Learning Initiatives | CES 2027",
    "url": "https://luma.com/aotl4jaw",
    "kind": "conference",
@@ -445,6 +445,20 @@
    "notified": true
   },
   {
+   "name": "CES & Agentics Foundation Mixer",
+   "url": "https://luma.com/agentics-rqjw",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-21",
+   "notified": true
+  },
+  {
    "name": "CES 2027\u30b5\u30a4\u30c9\u30a4\u30d9\u30f3\u30c8\uff1a\u30c6\u30af\u30ce\u30ed\u30b8\u30fc\uff0b\u30ed\u30c7\u30aa\uff0b\u30c9\u30ea\u30f3\u30af\uff08\u65e5\u672c\u4eba\u5411\u3051\uff09",
    "url": "https://luma.com/1ga2fqtc",
    "kind": "meetup",
@@ -470,7 +484,21 @@
     "luma"
    ],
    "first_seen": "2026-12-18",
-   "notified": false
+   "notified": true
+  },
+  {
+   "name": "Sacramento | Claude Conversation",
+   "url": "https://luma.com/claude-k2kz",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Sacramento",
+   "state": "California",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-21",
+   "notified": true
   },
   {
    "name": "SB Hacks XIII",
@@ -540,7 +568,7 @@
     "luma"
    ],
    "first_seen": "2026-12-18",
-   "notified": false
+   "notified": true
   },
   {
    "name": "CodeMash Great Lakes 2027",
@@ -568,6 +596,20 @@
     "luma"
    ],
    "first_seen": "2026-10-08",
+   "notified": true
+  },
+  {
+   "name": "Las Vegas | Beginner Claude Workshop for Small Business",
+   "url": "https://luma.com/claude-qm28",
+   "kind": "meetup",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-21",
    "notified": true
   },
   {
@@ -628,6 +670,20 @@
    "notified": true
   },
   {
+   "name": "DragonHacks",
+   "url": "https://dragonhacks.xyz",
+   "kind": "hackathon",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "city": "Philadelphia",
+   "state": "Pennsylvania",
+   "sources": [
+    "mlh"
+   ],
+   "first_seen": "2026-12-21",
+   "notified": true
+  },
+  {
    "name": "HackBI X",
    "url": "https://hackbi.org/",
    "kind": "hackathon",
@@ -653,6 +709,20 @@
     "mlh"
    ],
    "first_seen": "2026-10-12",
+   "notified": true
+  },
+  {
+   "name": "Who Gets Included? A Community Conversation on AI and Disability (w/ The AI Collective)",
+   "url": "https://luma.com/aic-at-1-16",
+   "kind": "meetup",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "city": "Athens",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-21",
    "notified": true
   },
   {
@@ -709,7 +779,7 @@
     "luma"
    ],
    "first_seen": "2026-12-18",
-   "notified": false
+   "notified": true
   },
   {
    "name": "AI Collective x Gauntlet AI | Inside the Gauntlet (w/ The AI Collective)",
@@ -864,7 +934,7 @@
     "luma"
    ],
    "first_seen": "2026-12-18",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Product-Led Summit | Washington, D.C.",
@@ -920,7 +990,7 @@
     "luma"
    ],
    "first_seen": "2026-12-20",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Beacon Hacks",
