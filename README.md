@@ -28,11 +28,11 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**270 upcoming events**: 56 hackathons, 164 conferences and 50 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**276 upcoming events**: 56 hackathons, 171 conferences and 49 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 21, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 22, 2026.</sub>
 
-### 🆕 Just announced (31 this week)
+### 🆕 Just announced (35 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
@@ -41,11 +41,11 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [DragonHacks](https://dragonhacks.xyz) | Jan 16⁠–⁠17 | Philadelphia, Pennsylvania | Hackathon |
 | [RoseHack](https://rosehackucr.com/) | Jan 30⁠–⁠31 | Riverside, California | Hackathon |
 | [KCD Florida](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/) | Feb 19 | Miami, FL | Conference |
-| [Twilio SIGNAL 2027](https://signal.twilio.com/signal27/cfp) | Apr 13⁠–⁠14 | San Francisco, CA | Conference |
+| [Day of Data Atlanta 2027](https://dayofdata.org/) | Mar 12⁠–⁠13 | Alpharetta, GA | Conference |
+| [Nashville Microsoft AI Community Day 2027](https://TNDays.com/Nashville27) | Apr 2 | Nashville, TN | Conference |
 | [2027 Applied Machine Learning Conference](https://appliedml.us) | Apr 15⁠–⁠17 | Charlottesville, VA | Conference |
-| [Ekoparty Security Conference 2027](https://www.ekoparty.org/miami) | May 14⁠–⁠15 | Fort Lauderdale, FL | Conference |
-| [BSidesDayton 2027](https://bsidesdayton.com/) | May 15 | Dayton, OH | Conference |
-| [CascadiaJS](https://cascadiajs.com) | Jun 7⁠–⁠8 | Seattle, WA | Conference |
+| [Software Quality Summit Denver 2027](https://www.testingmind.com/event/software-quality-summit-denver/) | Apr 15 | Denver, CO | Conference |
+| [Atlanta Cloud + AI Conference 2027](https://atlantacloudconference.com/) | Apr 24 | Marietta, GA | Conference |
 
 ### 🏁 Next hackathons
 
