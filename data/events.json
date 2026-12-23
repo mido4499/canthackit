@@ -10,20 +10,6 @@
  ],
  "events": [
   {
-   "name": "Year-End Claude RWD Quant Celebration",
-   "url": "https://luma.com/claude-9b23",
-   "kind": "meetup",
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "city": "New York",
-   "state": "New York",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-08",
-   "notified": true
-  },
-  {
    "name": "Founders Holiday Mixer (w/ The AI Collective)",
    "url": "https://luma.com/aic-ny-12-22",
    "kind": "meetup",
@@ -35,20 +21,6 @@
     "luma"
    ],
    "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
-   "name": "Miami | Claude & Coffee with We Create and Dreamaker",
-   "url": "https://luma.com/claude-il7j",
-   "kind": "meetup",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "city": "Miami",
-   "state": "Florida",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-12-16",
    "notified": true
   },
   {
@@ -2576,6 +2548,20 @@
    ],
    "first_seen": "2026-11-15",
    "notified": true
+  },
+  {
+   "name": "FIrebird Hacks",
+   "url": "https://ahs.phoenixbot.org/",
+   "kind": "hackathon",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "city": "Oak Hall",
+   "state": "Virginia",
+   "sources": [
+    "hackclub"
+   ],
+   "first_seen": "2026-12-23",
+   "notified": false
   },
   {
    "name": "Orlando Code Camp 2027",

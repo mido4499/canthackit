@@ -28,24 +28,24 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**276 upcoming events**: 56 hackathons, 171 conferences and 49 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**275 upcoming events**: 57 hackathons, 171 conferences and 47 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 22, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 23, 2026.</sub>
 
-### 🆕 Just announced (35 this week)
+### 🆕 Just announced (32 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [Automation on Tap · n8n + Lovable Hackathon Austin](https://luma.com/n8n-fv78) | Jan 12⁠–⁠13 | Austin, Texas | Hackathon |
-| [Cruzhacks](https://cruzhacks.com) | Jan 15⁠–⁠17 | Santa Cruz, California | Hackathon |
 | [DragonHacks](https://dragonhacks.xyz) | Jan 16⁠–⁠17 | Philadelphia, Pennsylvania | Hackathon |
-| [RoseHack](https://rosehackucr.com/) | Jan 30⁠–⁠31 | Riverside, California | Hackathon |
+| [FIrebird Hacks](https://ahs.phoenixbot.org/) | Apr 17 | Oak Hall, Virginia | Hackathon |
 | [KCD Florida](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/) | Feb 19 | Miami, FL | Conference |
 | [Day of Data Atlanta 2027](https://dayofdata.org/) | Mar 12⁠–⁠13 | Alpharetta, GA | Conference |
 | [Nashville Microsoft AI Community Day 2027](https://TNDays.com/Nashville27) | Apr 2 | Nashville, TN | Conference |
 | [2027 Applied Machine Learning Conference](https://appliedml.us) | Apr 15⁠–⁠17 | Charlottesville, VA | Conference |
 | [Software Quality Summit Denver 2027](https://www.testingmind.com/event/software-quality-summit-denver/) | Apr 15 | Denver, CO | Conference |
 | [Atlanta Cloud + AI Conference 2027](https://atlantacloudconference.com/) | Apr 24 | Marietta, GA | Conference |
+| [Ekoparty Security Conference 2027](https://www.ekoparty.org/miami) | May 14⁠–⁠15 | Fort Lauderdale, FL | Conference |
 
 ### 🏁 Next hackathons
 
