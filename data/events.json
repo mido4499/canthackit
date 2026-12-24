@@ -10,20 +10,6 @@
  ],
  "events": [
   {
-   "name": "Founders Holiday Mixer (w/ The AI Collective)",
-   "url": "https://luma.com/aic-ny-12-22",
-   "kind": "meetup",
-   "start": "2026-12-22",
-   "end": "2026-12-23",
-   "city": "New York",
-   "state": "New York",
-   "sources": [
-    "luma"
-   ],
-   "first_seen": "2026-11-24",
-   "notified": true
-  },
-  {
    "name": "CES 2027",
    "url": "https://dev.events/conferences/ces-2027-mc0vtou1",
    "kind": "conference",
