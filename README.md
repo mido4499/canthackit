@@ -30,13 +30,12 @@ It's free, takes one click, and it's how other students and job seekers discover
 <!-- upcoming-events:start -->
 **274 upcoming events**: 57 hackathons, 171 conferences and 46 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 24, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 25, 2026.</sub>
 
-### 🆕 Just announced (20 this week)
+### 🆕 Just announced (16 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
-| [Automation on Tap · n8n + Lovable Hackathon Austin](https://luma.com/n8n-fv78) | Jan 12⁠–⁠13 | Austin, Texas | Hackathon |
 | [DragonHacks](https://dragonhacks.xyz) | Jan 16⁠–⁠17 | Philadelphia, Pennsylvania | Hackathon |
 | [FIrebird Hacks](https://ahs.phoenixbot.org/) | Apr 17 | Oak Hall, Virginia | Hackathon |
 | [Day of Data Atlanta 2027](https://dayofdata.org/) | Mar 12⁠–⁠13 | Alpharetta, GA | Conference |
@@ -46,6 +45,7 @@ It's free, takes one click, and it's how other students and job seekers discover
 | [QA or the Highway 2027](https://www.qaorthehwy.com/) | Jun 11 | Columbus, OH | Conference |
 | [Nebraska.Code() 2027](https://nebraskacode.amegala.com/) | Jun 23⁠–⁠25 | Lincoln, NE | Conference |
 | [Laracon 2027](https://laravel.com/laracon) | Sep 21⁠–⁠22 | Nashville, TN | Conference |
+| [Netherlands Networking Drinks @ The Front Yard](https://luma.com/ggmuoutz) | Jan 8 | Las Vegas, Nevada | Meetup |
 
 ### 🏁 Next hackathons
 
