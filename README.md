@@ -28,24 +28,24 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**274 upcoming events**: 57 hackathons, 171 conferences and 46 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**276 upcoming events**: 57 hackathons, 173 conferences and 46 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 26, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 27, 2026.</sub>
 
-### 🆕 Just announced (16 this week)
+### 🆕 Just announced (17 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
 | [DragonHacks](https://dragonhacks.xyz) | Jan 16⁠–⁠17 | Philadelphia, Pennsylvania | Hackathon |
 | [FIrebird Hacks](https://ahs.phoenixbot.org/) | Apr 17 | Oak Hall, Virginia | Hackathon |
+| [ThunderSec](https://partiful.com/e/g9mjemlXTSVuGhAE6U3k?c=Nujy62su) | Mar 5 | Mesa, AZ | Conference |
 | [Day of Data Atlanta 2027](https://dayofdata.org/) | Mar 12⁠–⁠13 | Alpharetta, GA | Conference |
 | [Nashville Microsoft AI Community Day 2027](https://TNDays.com/Nashville27) | Apr 2 | Nashville, TN | Conference |
+| [Devopsdays Houston](https://devopsdays.org/events/2027-houston) | Apr 13⁠–⁠14 | Houston, TX | Conference |
 | [Software Quality Summit Denver 2027](https://www.testingmind.com/event/software-quality-summit-denver/) | Apr 15 | Denver, CO | Conference |
 | [Atlanta Cloud + AI Conference 2027](https://atlantacloudconference.com/) | Apr 24 | Marietta, GA | Conference |
 | [QA or the Highway 2027](https://www.qaorthehwy.com/) | Jun 11 | Columbus, OH | Conference |
 | [Nebraska.Code() 2027](https://nebraskacode.amegala.com/) | Jun 23⁠–⁠25 | Lincoln, NE | Conference |
-| [Laracon 2027](https://laravel.com/laracon) | Sep 21⁠–⁠22 | Nashville, TN | Conference |
-| [Netherlands Networking Drinks @ The Front Yard](https://luma.com/ggmuoutz) | Jan 8 | Las Vegas, Nevada | Meetup |
 
 ### 🏁 Next hackathons
 

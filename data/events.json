@@ -1747,6 +1747,20 @@
    "notified": true
   },
   {
+   "name": "ThunderSec",
+   "url": "https://partiful.com/e/g9mjemlXTSVuGhAE6U3k?c=Nujy62su",
+   "kind": "conference",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "city": "Mesa, AZ",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-27",
+   "notified": true
+  },
+  {
    "name": "HenHacks",
    "url": "https://www.henhackshackathon.com/",
    "kind": "hackathon",
@@ -1829,7 +1843,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-22",
-   "notified": false
+   "notified": true
   },
   {
    "name": "AI Context New York",
@@ -2151,7 +2165,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-22",
-   "notified": false
+   "notified": true
   },
   {
    "name": "BSidesSF 2027",
@@ -2353,6 +2367,20 @@
    "notified": true
   },
   {
+   "name": "Devopsdays Houston",
+   "url": "https://devopsdays.org/events/2027-houston",
+   "kind": "conference",
+   "start": "2027-04-13",
+   "end": "2027-04-14",
+   "city": "Houston, TX",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2026-12-27",
+   "notified": true
+  },
+  {
    "name": "KCD Washington DC",
    "url": "https://dev.events/conferences/kcd-washington-dc-cxm4u51m",
    "kind": "conference",
@@ -2463,7 +2491,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-22",
-   "notified": false
+   "notified": true
   },
   {
    "name": "LA Hacks 27",
@@ -2547,7 +2575,7 @@
     "hackclub"
    ],
    "first_seen": "2026-12-23",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Orlando Code Camp 2027",
@@ -2702,7 +2730,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-22",
-   "notified": false
+   "notified": true
   },
   {
    "name": "BSidesCharm2027",
@@ -3346,7 +3374,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-22",
-   "notified": false
+   "notified": true
   },
   {
    "name": "ETHConf",
@@ -3461,7 +3489,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-22",
-   "notified": false
+   "notified": true
   },
   {
    "name": "PlatformCon Live Day New York 2027",
@@ -3757,7 +3785,7 @@
     "developers.events"
    ],
    "first_seen": "2026-12-22",
-   "notified": false
+   "notified": true
   },
   {
    "name": "Product-Led Summit | San Francisco",
