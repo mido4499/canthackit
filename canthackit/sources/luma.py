@@ -17,17 +17,31 @@ from canthackit.models import Event, guess_kind
 
 API = "https://api2.luma.com"
 CATEGORY_PAGES = ("https://luma.com/tech", "https://luma.com/ai")
-NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', re.S)
+# Luma's Next.js payload. Extra attributes such as crossorigin="anonymous" are allowed.
+NEXT_DATA = re.compile(
+    r'<script\b[^>]*\bid=["\']__NEXT_DATA__["\'][^>]*>(.*?)</script>',
+    re.S,
+)
 MAX_PAGES_PER_CALENDAR = 5  # 50 events each
+
+
+def parse_category_page(page: str) -> list[str]:
+    """Calendar IDs featured on a Luma category page (Tech, AI, ...)."""
+    match = NEXT_DATA.search(page)
+    if match is None:
+        raise ValueError("Luma category page is missing __NEXT_DATA__")
+    data = json.loads(match.group(1))["props"]["pageProps"]["initialData"]
+    ids = []
+    for key in ("featured_calendars", "timeline_calendars"):
+        ids += [c["calendar"]["api_id"] for c in data["data"].get(key, [])]
+    return ids
 
 
 def featured_calendars(client: httpx.Client) -> list[str]:
     ids = []
     for url in CATEGORY_PAGES:
         page = client.get(url).raise_for_status().text
-        data = json.loads(NEXT_DATA.search(page).group(1))["props"]["pageProps"]["initialData"]
-        for key in ("featured_calendars", "timeline_calendars"):
-            ids += [c["calendar"]["api_id"] for c in data["data"].get(key, [])]
+        ids += parse_category_page(page)
     return ids
 
 
