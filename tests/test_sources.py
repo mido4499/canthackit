@@ -2,6 +2,7 @@ import json
 from datetime import date
 
 import httpx
+import pytest
 
 from canthackit.sources import dev_conferences, eventbrite, hackclub, luma, mlh
 from canthackit.sources.devpost import parse_page
@@ -129,6 +130,38 @@ def test_mlh_keeps_us_in_person():
     assert (
         events[0].start == date(2026, 10, 9) and events[0].location == "Chapel Hill, North Carolina"
     )
+
+
+def _luma_category_page(script_attrs: str) -> str:
+    payload = {
+        "props": {
+            "pageProps": {
+                "initialData": {
+                    "data": {
+                        "featured_calendars": [{"calendar": {"api_id": "cal-featured"}}],
+                        "timeline_calendars": [{"calendar": {"api_id": "cal-timeline"}}],
+                    }
+                }
+            }
+        }
+    }
+    return f"<html><script {script_attrs}>{json.dumps(payload)}</script></html>"
+
+
+def test_luma_category_page_reads_calendars_with_extra_script_attrs():
+    # Live pages now include crossorigin="anonymous" on the Next.js payload tag.
+    page = _luma_category_page('id="__NEXT_DATA__" type="application/json" crossorigin="anonymous"')
+    assert luma.parse_category_page(page) == ["cal-featured", "cal-timeline"]
+
+
+def test_luma_category_page_still_reads_plain_next_data_tag():
+    page = _luma_category_page('id="__NEXT_DATA__" type="application/json"')
+    assert luma.parse_category_page(page) == ["cal-featured", "cal-timeline"]
+
+
+def test_luma_category_page_missing_next_data():
+    with pytest.raises(ValueError, match="__NEXT_DATA__"):
+        luma.parse_category_page("<html>no payload</html>")
 
 
 def test_luma_entry_filtering_and_urls():
