@@ -10,6 +10,34 @@
  ],
  "events": [
   {
+   "name": "Codex Community Meetup \u2013 New York City",
+   "url": "https://luma.com/42dph9q2",
+   "kind": "meetup",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "Vibe Night in Sandy Springs (w/ The AI Collective)",
+   "url": "https://luma.com/aic-at-1-5",
+   "kind": "meetup",
+   "start": "2027-01-05",
+   "end": "2027-01-06",
+   "city": "Sandy Springs",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "CES 2027",
    "url": "https://dev.events/conferences/ces-2027-mc0vtou1",
    "kind": "conference",
@@ -39,6 +67,20 @@
    "notified": true
   },
   {
+   "name": "Revenue Build Night | Claude Community x Big Sister | Jan 5",
+   "url": "https://luma.com/claude-o2ga",
+   "kind": "meetup",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "city": "Austin",
+   "state": "Texas",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "AI Show & Tell (w/ The AI Collective)",
    "url": "https://luma.com/aic-cl-1-7",
    "kind": "meetup",
@@ -64,6 +106,20 @@
     "luma"
    ],
    "first_seen": "2026-12-08",
+   "notified": true
+  },
+  {
+   "name": "Consumer Growth Leaders Dinner - AI Creatives in 2027",
+   "url": "https://luma.com/d02740ti",
+   "kind": "meetup",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -109,6 +165,20 @@
    "notified": true
   },
   {
+   "name": "Morning Padel and Breakfast",
+   "url": "https://luma.com/padel-and-breakfast-ces-2027",
+   "kind": "meetup",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "Sigma Connectivity Mixer 2027",
    "url": "https://luma.com/dy0y1tc6",
    "kind": "meetup",
@@ -151,6 +221,48 @@
    "notified": true
   },
   {
+   "name": "4247 borderless for CES, Founders talk Night",
+   "url": "https://luma.com/lv19gjof",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "AI for Business Owners @CES: Protect Data. Automate Work.",
+   "url": "https://luma.com/216g0hlf",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "AI Tinkerers Kansas City: Inaugural Meetup",
+   "url": "https://luma.com/AITinkerersKC01",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Kansas City",
+   "state": "Missouri",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "Asan Tech Global Forum 2027 in Las Vegas | Asan\u2013Nevada Tech Partnership | CES 2027",
    "url": "https://luma.com/wv0kf94c",
    "kind": "meetup",
@@ -162,6 +274,20 @@
     "luma"
    ],
    "first_seen": "2026-12-06",
+   "notified": true
+  },
+  {
+   "name": "CES 2027 Afterparty&Demo Day",
+   "url": "https://luma.com/ces27",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -221,6 +347,34 @@
    "notified": true
   },
   {
+   "name": "CES Going Global: US Market Expansion & AI Compliance",
+   "url": "https://luma.com/novitaces2027",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "CES Happy Hour with Flam x LUMA Partners x Canvas Worldwide\ud83c\udf78",
+   "url": "https://luma.com/t4q90mfj",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Clark County",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "CES Robotics Happy Hour: Hosted by Intelligence Factory \ud83e\udd16",
    "url": "https://luma.com/mkk523vl",
    "kind": "meetup",
@@ -232,6 +386,34 @@
     "luma"
    ],
    "first_seen": "2026-12-17",
+   "notified": true
+  },
+  {
+   "name": "China Innovation Night @ CES 2027 | VIP Reception & Executive Dinner",
+   "url": "https://luma.com/CES-2027",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "Conversational AI & Physical AI Mixer @ CES 2027",
+   "url": "https://luma.com/agora-conversational-ai-mixer-ces2027",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -263,6 +445,20 @@
    "notified": true
   },
   {
+   "name": "Hong Kong Tech Networking Reception @ CES 2027",
+   "url": "https://luma.com/bc77m31w",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "Netherlands Networking Drinks @ The Front Yard",
    "url": "https://luma.com/ggmuoutz",
    "kind": "meetup",
@@ -291,6 +487,20 @@
    "notified": true
   },
   {
+   "name": "Personal AI @ CES - Wearables x OpenClaw, Hermes, OpenSource AI",
+   "url": "https://luma.com/7pcfvxqy",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "Physical & Digital Breakfast @ CES2027 (Friday)",
    "url": "https://luma.com/ci9v7d63",
    "kind": "meetup",
@@ -302,6 +512,20 @@
     "luma"
    ],
    "first_seen": "2026-12-05",
+   "notified": true
+  },
+  {
+   "name": "Physical AI Hardware & Software Mixer",
+   "url": "https://luma.com/jhlndij3",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -319,6 +543,20 @@
    "notified": true
   },
   {
+   "name": "Robotics Commercialization Summit 2027: Physical AI Meets America\u2019s Top Chains | CES 2027 Week",
+   "url": "https://luma.com/PhysicalAIMeetsAmericasTopChains",
+   "kind": "conference",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "SIDE EVENT DURING CES 2027 = TECH+RODEO+DRINKS",
    "url": "https://luma.com/1y7sj3ve",
    "kind": "meetup",
@@ -330,6 +568,20 @@
     "luma"
    ],
    "first_seen": "2026-11-11",
+   "notified": true
+  },
+  {
+   "name": "SV VIP Club 2027 CES AI Leaders Reception",
+   "url": "https://luma.com/ihtj3gap",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -417,6 +669,20 @@
    "notified": true
   },
   {
+   "name": "CES-AI \u5e94\u7528\u4e4b\u591c\uff5c\u4e2d\u7f8e\u5185\u5708\u5927\u4f1a \u00b7 US \u00d7 China AI Apps Night",
+   "url": "https://luma.com/k9hyypwo",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "Escape the Cloud: AI, Health, and Cybersecurity | CES Breakfast",
    "url": "https://luma.com/iipq4z3d",
    "kind": "meetup",
@@ -428,6 +694,76 @@
     "luma"
    ],
    "first_seen": "2026-12-18",
+   "notified": true
+  },
+  {
+   "name": "Food Tech & Hardware Founders Happy Hour at CES",
+   "url": "https://luma.com/atv4gnok",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "Hardware & Agents Exclusive Founder Gathering",
+   "url": "https://luma.com/photonhq-72n1",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "Physical AI After Hours | An Evening with Hardware Builders",
+   "url": "https://luma.com/4260uf6j",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "Physical AI After Hours \u2014 What's Actually Working?",
+   "url": "https://luma.com/vuznw94f",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "ROBOTICS MEETS HARDWARE",
+   "url": "https://luma.com/8i0lsiq6",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -470,6 +806,62 @@
     "hackclub"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "The Creator Collective: Kickstarter \u00d7 INNO100 \u00d7 GOC Mixer",
+   "url": "https://luma.com/pt6yai8a",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "The Seduction of Super-Intelligence, Beyond Automation: AI Agents That Learn & Decide (w/ The AI Collective)",
+   "url": "https://luma.com/aic-at-1-9",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "AgentAngels Kickoff Investor Showcase",
+   "url": "https://luma.com/AgentAngelsKickoffCES",
+   "kind": "meetup",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "Physics Rules: One Last Coffee Before You Go | CES 2027",
+   "url": "https://luma.com/fmulpdg4",
+   "kind": "meetup",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -586,6 +978,34 @@
    "notified": true
   },
   {
+   "name": "AI & the Future of Human Expertise (w/ The AI Collective)",
+   "url": "https://luma.com/aic-at-1-15",
+   "kind": "meetup",
+   "start": "2027-01-15",
+   "end": "2027-01-16",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "AI Collective 2027",
+   "url": "https://luma.com/aic-sac-2027",
+   "kind": "meetup",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "city": "Sacramento",
+   "state": "California",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "Cruzhacks",
    "url": "https://cruzhacks.com",
    "kind": "hackathon",
@@ -597,6 +1017,34 @@
     "mlh"
    ],
    "first_seen": "2026-12-16",
+   "notified": true
+  },
+  {
+   "name": "Seattle | Claude Conversation: Women Building with AI",
+   "url": "https://luma.com/claude-convo",
+   "kind": "meetup",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "city": "Seattle",
+   "state": "Washington",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "Codex Community Meetup \u2013 New York City",
+   "url": "https://luma.com/1ob8qe51",
+   "kind": "meetup",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -642,6 +1090,20 @@
    "notified": true
   },
   {
+   "name": "Nucleate San Antonio Team Launch",
+   "url": "https://luma.com/08nbpfhz",
+   "kind": "meetup",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "city": "San Antonio",
+   "state": "Texas",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "QWER Hacks",
    "url": "https://www.qwerhacks.com/",
    "kind": "hackathon",
@@ -667,6 +1129,20 @@
     "luma"
    ],
    "first_seen": "2026-12-21",
+   "notified": true
+  },
+  {
+   "name": "Lenny\u2019s Newsletter Meetup in New York (with free drinks courtesy of Higgsfield)",
+   "url": "https://luma.com/284a2gdy",
+   "kind": "meetup",
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "city": "New York",
+   "state": "New York",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -723,6 +1199,20 @@
     "luma"
    ],
    "first_seen": "2026-12-18",
+   "notified": true
+  },
+  {
+   "name": "Vibin' Out with Hartford AI Collective",
+   "url": "https://luma.com/aic-ha-1-21",
+   "kind": "meetup",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "city": "West Hartford",
+   "state": "Connecticut",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -895,6 +1385,34 @@
    "notified": true
   },
   {
+   "name": "Lenny\u2019s Newsletter Meetup in Detroit (with free drinks courtesy of Higgsfield) - Product Podcast Discussion format",
+   "url": "https://luma.com/r11j9tie",
+   "kind": "meetup",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "city": "Farmington",
+   "state": "Michigan",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
+   "name": "n8n Meetup Charlotte",
+   "url": "https://luma.com/n8n-ows8",
+   "kind": "meetup",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "city": "Charlotte",
+   "state": "North Carolina",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
+   "notified": true
+  },
+  {
    "name": "BSides St. Pete 2027",
    "url": "https://dev.events/conferences/b-sides-st-pete-2027-fdevnifm",
    "kind": "conference",
@@ -934,6 +1452,20 @@
     "luma"
    ],
    "first_seen": "2026-12-20",
+   "notified": true
+  },
+  {
+   "name": "SF Pitch Night \ud83d\ude80 (w. The AI Collective & Atlassian)",
+   "url": "https://luma.com/sfpitchnightjan27",
+   "kind": "meetup",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "city": "San Francisco",
+   "state": "California",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {
@@ -1048,6 +1580,20 @@
     "developers.events"
    ],
    "first_seen": "2026-10-06",
+   "notified": true
+  },
+  {
+   "name": "AI Collective Job Fair (w/ The AI Collective)",
+   "url": "https://luma.com/aic-at-2-5",
+   "kind": "meetup",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "city": "Atlanta",
+   "state": "Georgia",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2026-12-31",
    "notified": true
   },
   {

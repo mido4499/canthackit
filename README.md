@@ -28,16 +28,24 @@ It's free, takes one click, and it's how other students and job seekers discover
 ## 📅 Upcoming events
 
 <!-- upcoming-events:start -->
-**276 upcoming events**: 57 hackathons, 173 conferences and 46 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
+**315 upcoming events**: 57 hackathons, 174 conferences and 84 meetups. [Browse and filter all of them →](https://mido4499.github.io/canthackit/)
 
-<sub>Updated automatically every day. Last update: December 30, 2026.</sub>
+<sub>Updated automatically every day. Last update: December 31, 2026.</sub>
 
-### 🆕 Just announced (2 this week)
+### 🆕 Just announced (41 this week)
 
 | Event | When | Where | Type |
 |---|---|---|---|
+| [Robotics Commercialization Summit 2027: Physical AI Meets America’s Top Chains \| CES 2027 Week](https://luma.com/PhysicalAIMeetsAmericasTopChains) | Jan 8 | Las Vegas, Nevada | Conference |
 | [ThunderSec](https://partiful.com/e/g9mjemlXTSVuGhAE6U3k?c=Nujy62su) | Mar 5 | Mesa, AZ | Conference |
 | [Devopsdays Houston](https://devopsdays.org/events/2027-houston) | Apr 13⁠–⁠14 | Houston, TX | Conference |
+| [Codex Community Meetup – New York City](https://luma.com/42dph9q2) | Jan 2⁠–⁠3 | New York, New York | Meetup |
+| [Vibe Night in Sandy Springs (w/ The AI Collective)](https://luma.com/aic-at-1-5) | Jan 5⁠–⁠6 | Sandy Springs, Georgia | Meetup |
+| [Revenue Build Night \| Claude Community x Big Sister \| Jan 5](https://luma.com/claude-o2ga) | Jan 6 | Austin, Texas | Meetup |
+| [Consumer Growth Leaders Dinner - AI Creatives in 2027](https://luma.com/d02740ti) | Jan 7 | Las Vegas, Nevada | Meetup |
+| [Morning Padel and Breakfast](https://luma.com/padel-and-breakfast-ces-2027) | Jan 7 | Las Vegas, Nevada | Meetup |
+| [4247 borderless for CES, Founders talk Night](https://luma.com/lv19gjof) | Jan 8 | Las Vegas, Nevada | Meetup |
+| [AI Tinkerers Kansas City: Inaugural Meetup](https://luma.com/AITinkerersKC01) | Jan 8 | Kansas City, Missouri | Meetup |
 
 ### 🏁 Next hackathons
 
