@@ -571,6 +571,20 @@
    "notified": true
   },
   {
+   "name": "Sisters: Female Founders & Funders Morning Coffee Networking @ CES 2027",
+   "url": "https://luma.com/8fuo096x",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2027-01-02",
+   "notified": false
+  },
+  {
    "name": "SV VIP Club 2027 CES AI Leaders Reception",
    "url": "https://luma.com/ihtj3gap",
    "kind": "meetup",
@@ -599,6 +613,20 @@
    "notified": true
   },
   {
+   "name": "THE VOICE OF EVIDENCE NETWORK LIVE \u2014 TOP 100 INNOVATIONS OF 2027: From Innovation to Implementation",
+   "url": "https://luma.com/najav17s",
+   "kind": "meetup",
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2027-01-02",
+   "notified": false
+  },
+  {
    "name": "Waving Entertainment Tech Summit at UNLV Immersive Learning Initiatives | CES 2027",
    "url": "https://luma.com/aotl4jaw",
    "kind": "conference",
@@ -611,6 +639,20 @@
    ],
    "first_seen": "2026-12-05",
    "notified": true
+  },
+  {
+   "name": "An Exclusive Evening with Cori at CES 2027",
+   "url": "https://luma.com/yr4rcwkx",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2027-01-02",
+   "notified": false
   },
   {
    "name": "Beyond Borders: Deep Tech Go-Global Night | \u65e0\u754c\u51fa\u6d77\uff1aDeep Tech \u521b\u59cb\u4eba\u4e4b\u591c",
@@ -667,6 +709,20 @@
    ],
    "first_seen": "2026-11-11",
    "notified": true
+  },
+  {
+   "name": "CES GAME NIGHT: A Bay Area Startup Survival Simulator",
+   "url": "https://luma.com/yy0j1uot",
+   "kind": "meetup",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "state": "Nevada",
+   "sources": [
+    "luma"
+   ],
+   "first_seen": "2027-01-02",
+   "notified": false
   },
   {
    "name": "CES-AI \u5e94\u7528\u4e4b\u591c\uff5c\u4e2d\u7f8e\u5185\u5708\u5927\u4f1a \u00b7 US \u00d7 China AI Apps Night",
@@ -4178,6 +4234,20 @@
    "notified": true
   },
   {
+   "name": "KCDC",
+   "url": "https://www.kcdc.info/",
+   "kind": "conference",
+   "start": "2027-08-05",
+   "end": "2027-08-06",
+   "city": "Kansas City, MO",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2027-01-02",
+   "notified": false
+  },
+  {
    "name": "TechMentor & Cybersecurity Live 2027",
    "url": "https://techmentorevents.com/events/microsofthq-2027/home.aspx",
    "kind": "conference",
@@ -4318,6 +4388,20 @@
    ],
    "first_seen": "2026-12-10",
    "notified": true
+  },
+  {
+   "name": "CppCon 2027",
+   "url": "https://cppcon.org",
+   "kind": "conference",
+   "start": "2027-09-18",
+   "end": "2027-09-24",
+   "city": "Aurora, CO",
+   "state": "",
+   "sources": [
+    "developers.events"
+   ],
+   "first_seen": "2027-01-02",
+   "notified": false
   },
   {
    "name": "StarWest 2027",
